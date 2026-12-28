@@ -44,6 +44,16 @@ def sort_key(row: dict) -> tuple:
     )
 
 
+def to_json_rows(rows: list[dict]) -> list[dict]:
+    out = []
+    for row in rows:
+        item = dict(row)
+        year_str = item["release_year"].strip()
+        item["release_year"] = int(year_str) if year_str.isdigit() else None
+        out.append(item)
+    return out
+
+
 def main() -> int:
     parser = argparse.ArgumentParser()
     parser.add_argument("--fix", action="store_true", help="Sort CSV and regenerate JSON.")
@@ -73,6 +83,10 @@ def main() -> int:
         if row["platform"] not in VALID_PLATFORMS:
             errors.append(f"Line {idx}: unexpected platform '{row['platform']}'")
 
+        year_str = row["release_year"].strip()
+        if year_str and (not year_str.isdigit() or len(year_str) != 4):
+            errors.append(f"Line {idx}: invalid release_year '{year_str}' ({row['title']})")
+
         pair = (code, row["ms_product_id"] or row["title"].lower())
         if pair in seen_pairs:
             errors.append(f"Line {idx}: duplicate entry for barcode {code} ({row['title']})")
@@ -84,16 +98,15 @@ def main() -> int:
         return 1
 
     sorted_rows = sorted(rows, key=sort_key)
+    expected_json = json.dumps(to_json_rows(sorted_rows), indent=2, ensure_ascii=False) + "\n"
 
     if args.fix:
-        with CSV_PATH.open("w", encoding="utf-8", newline="") as f:
-            writer = csv.DictWriter(f, fieldnames=EXPECTED_COLUMNS)
+        with CSV_PATH.open("w", encoding="utf-8", newline="\n") as f:
+            writer = csv.DictWriter(f, fieldnames=EXPECTED_COLUMNS, lineterminator="\n")
             writer.writeheader()
             writer.writerows(sorted_rows)
-        JSON_PATH.write_text(
-            json.dumps(sorted_rows, indent=2, ensure_ascii=False) + "\n",
-            encoding="utf-8",
-        )
+        with JSON_PATH.open("w", encoding="utf-8", newline="\n") as f:
+            f.write(expected_json)
         print(f"Sorted {len(sorted_rows)} rows and regenerated {JSON_PATH}.")
         return 0
 
@@ -101,7 +114,6 @@ def main() -> int:
         print("ERROR: data/xbox_upcs.csv is not sorted. Run: python scripts/validate.py --fix")
         return 1
 
-    expected_json = json.dumps(sorted_rows, indent=2, ensure_ascii=False) + "\n"
     if not JSON_PATH.exists() or JSON_PATH.read_text(encoding="utf-8") != expected_json:
         print("ERROR: data/xbox_upcs.json is out of sync. Run: python scripts/validate.py --fix")
         return 1
