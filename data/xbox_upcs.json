@@ -1,5 +1,38 @@
 [
   {
+    "barcode": "884095225063",
+    "format": "UPC-A",
+    "title": "007 First Light",
+    "edition": "Standard",
+    "region": "NA",
+    "platform": "XS",
+    "ms_product_id": "9PN198B459VB",
+    "release_year": 2026,
+    "d2d_status": "YES"
+  },
+  {
+    "barcode": "722674220538",
+    "format": "UPC-A",
+    "title": "Ace Combat 7: Skies Unknown",
+    "edition": "Standard",
+    "region": "NA",
+    "platform": "X1",
+    "ms_product_id": "BZ45MMFWZP7F",
+    "release_year": 2019,
+    "d2d_status": "NO"
+  },
+  {
+    "barcode": "816819013724",
+    "format": "UPC-A",
+    "title": "Agents of Mayhem",
+    "edition": "Day One Edition",
+    "region": "LATAM",
+    "platform": "X1",
+    "ms_product_id": "C07NM31J7HLP",
+    "release_year": 2017,
+    "d2d_status": "YES"
+  },
+  {
     "barcode": "816819013717",
     "format": "UPC-A",
     "title": "Agents of Mayhem",
@@ -19,6 +52,50 @@
     "platform": "X1",
     "ms_product_id": "C07NM31J7HLP",
     "release_year": 2017,
+    "d2d_status": "YES"
+  },
+  {
+    "barcode": "014633735253",
+    "format": "UPC-A",
+    "title": "Anthem",
+    "edition": "Standard",
+    "region": "NA",
+    "platform": "X1",
+    "ms_product_id": "BP9JQBJM0FNW",
+    "release_year": 2019,
+    "d2d_status": "YES"
+  },
+  {
+    "barcode": "722674240147",
+    "format": "UPC-A",
+    "title": "Armored Core VI: Fires of Rubicon",
+    "edition": "Standard",
+    "region": "NA",
+    "platform": "XS",
+    "ms_product_id": "9P4SV7R7N3HW",
+    "release_year": 2023,
+    "d2d_status": "YES"
+  },
+  {
+    "barcode": "814290015374",
+    "format": "UPC-A",
+    "title": "Ary and the Secret of Seasons",
+    "edition": "Standard",
+    "region": "NA",
+    "platform": "X1",
+    "ms_product_id": "9PHQSHKZL9W5",
+    "release_year": 2020,
+    "d2d_status": "YES"
+  },
+  {
+    "barcode": "887256114800",
+    "format": "UPC-A",
+    "title": "Assassin's Creed: Mirage",
+    "edition": "Standard",
+    "region": "NA",
+    "platform": "XS",
+    "ms_product_id": "9N4096HX1WWQ",
+    "release_year": 2023,
     "d2d_status": "YES"
   },
   {
@@ -66,6 +143,17 @@
     "d2d_status": "YES"
   },
   {
+    "barcode": "887256116330",
+    "format": "UPC-A",
+    "title": "Assassin's Creed: Shadows",
+    "edition": "Standard",
+    "region": "NA",
+    "platform": "XS",
+    "ms_product_id": "9P42LWGMC7K4",
+    "release_year": 2025,
+    "d2d_status": "YES"
+  },
+  {
     "barcode": "887256014377",
     "format": "UPC-A",
     "title": "Assassin's Creed: Syndicate",
@@ -99,6 +187,17 @@
     "d2d_status": "YES"
   },
   {
+    "barcode": "887256301354",
+    "format": "UPC-A",
+    "title": "Assassin's Creed: Unity",
+    "edition": "Standard",
+    "region": "LATAM",
+    "platform": "X1",
+    "ms_product_id": "BRQH27C9RGXS",
+    "release_year": 2014,
+    "d2d_status": "YES"
+  },
+  {
     "barcode": "887256301293",
     "format": "UPC-A",
     "title": "Assassin's Creed: Unity",
@@ -121,6 +220,17 @@
     "d2d_status": "YES"
   },
   {
+    "barcode": "887256110239",
+    "format": "UPC-A",
+    "title": "Assassin's Creed: Valhalla",
+    "edition": "Standard",
+    "region": "LATAM",
+    "platform": "X1",
+    "ms_product_id": "9P4NJFH17MRT",
+    "release_year": 2020,
+    "d2d_status": "YES"
+  },
+  {
     "barcode": "887256111861",
     "format": "UPC-A",
     "title": "Assassin's Creed: Valhalla",
@@ -129,6 +239,72 @@
     "platform": "X1",
     "ms_product_id": "9P4NJFH17MRT",
     "release_year": 2020,
+    "d2d_status": "YES"
+  },
+  {
+    "barcode": "812872017334",
+    "format": "UPC-A",
+    "title": "Assetto Corsa Competizione",
+    "edition": "Day One Edition",
+    "region": "NA",
+    "platform": "XS",
+    "ms_product_id": "9P6QRRZQKPCM",
+    "release_year": 2020,
+    "d2d_status": "YES"
+  },
+  {
+    "barcode": "040198003674",
+    "format": "UPC-A",
+    "title": "Attack on Titan 3",
+    "edition": "Standard",
+    "region": "NA",
+    "platform": "XS",
+    "ms_product_id": "9N79R5GT8Q6T",
+    "release_year": 2026,
+    "d2d_status": "YES"
+  },
+  {
+    "barcode": "887256113537",
+    "format": "UPC-A",
+    "title": "Avatar: Frontiers of Pandora",
+    "edition": "Standard",
+    "region": "NA",
+    "platform": "XS",
+    "ms_product_id": "9N9QJG4S82B5",
+    "release_year": 2023,
+    "d2d_status": "YES"
+  },
+  {
+    "barcode": "883929739936",
+    "format": "UPC-A",
+    "title": "Back 4 Blood",
+    "edition": "Standard",
+    "region": "NA",
+    "platform": "XS",
+    "ms_product_id": "BXLL06QN8HVP",
+    "release_year": 2021,
+    "d2d_status": "YES"
+  },
+  {
+    "barcode": "662248924625",
+    "format": "UPC-A",
+    "title": "BALAN WONDERWORLD",
+    "edition": "Standard",
+    "region": "LATAM",
+    "platform": "X1",
+    "ms_product_id": "9PBGBFL3504L",
+    "release_year": 2021,
+    "d2d_status": "NO"
+  },
+  {
+    "barcode": "883929412464",
+    "format": "UPC-A",
+    "title": "Batman: Arkham Knight",
+    "edition": "Standard",
+    "region": "LATAM",
+    "platform": "X1",
+    "ms_product_id": "BSLX1RNXR6H7",
+    "release_year": 2015,
     "d2d_status": "YES"
   },
   {
@@ -165,11 +341,33 @@
     "d2d_status": "YES"
   },
   {
+    "barcode": "014633742657",
+    "format": "UPC-A",
+    "title": "Battlefield 2042 (SX)",
+    "edition": "Standard",
+    "region": "NA",
+    "platform": "XS",
+    "ms_product_id": "9P0T51BDDWVT",
+    "release_year": 2021,
+    "d2d_status": "YES"
+  },
+  {
     "barcode": "014633374513",
     "format": "UPC-A",
     "title": "Battlefield 2042 (X1)",
     "edition": "",
     "region": "",
+    "platform": "X1",
+    "ms_product_id": "9PD5BFNZ4V7K",
+    "release_year": 2021,
+    "d2d_status": "YES"
+  },
+  {
+    "barcode": "014633374520",
+    "format": "UPC-A",
+    "title": "Battlefield 2042 (X1)",
+    "edition": "Standard",
+    "region": "LATAM",
     "platform": "X1",
     "ms_product_id": "9PD5BFNZ4V7K",
     "release_year": 2021,
@@ -185,6 +383,28 @@
     "ms_product_id": "BP15SF17LH13",
     "release_year": 2013,
     "d2d_status": "PARTIAL"
+  },
+  {
+    "barcode": "014633739725",
+    "format": "UPC-A",
+    "title": "Battlefield V",
+    "edition": "Deluxe Edition",
+    "region": "LATAM",
+    "platform": "X1",
+    "ms_product_id": "BZ2N7TQ0XCF2",
+    "release_year": 2018,
+    "d2d_status": "YES"
+  },
+  {
+    "barcode": "014633374469",
+    "format": "UPC-A",
+    "title": "Battlefield V",
+    "edition": "Deluxe Edition",
+    "region": "NA",
+    "platform": "X1",
+    "ms_product_id": "BZ2N7TQ0XCF2",
+    "release_year": 2018,
+    "d2d_status": "YES"
   },
   {
     "barcode": "5030941112437",
@@ -220,6 +440,105 @@
     "d2d_status": "YES"
   },
   {
+    "barcode": "884095231385",
+    "format": "UPC-A",
+    "title": "Beast of Reincarnation",
+    "edition": "Standard",
+    "region": "NA",
+    "platform": "XS",
+    "ms_product_id": "9NXWSWBM4H6T",
+    "release_year": 2026,
+    "d2d_status": "YES"
+  },
+  {
+    "barcode": "819338021027",
+    "format": "UPC-A",
+    "title": "Ben 10: Power Trip",
+    "edition": "Standard",
+    "region": "NA",
+    "platform": "X1",
+    "ms_product_id": "9NJWFF2KHL6H",
+    "release_year": 2020,
+    "d2d_status": "YES"
+  },
+  {
+    "barcode": "816819018965",
+    "format": "UPC-A",
+    "title": "Big Rumble Boxing: Creed Champions",
+    "edition": "Standard",
+    "region": "NA",
+    "platform": "X1",
+    "ms_product_id": "9PFKG7VBCHNM",
+    "release_year": 2021,
+    "d2d_status": "YES"
+  },
+  {
+    "barcode": "848466000772",
+    "format": "UPC-A",
+    "title": "Blackguards 2",
+    "edition": "Standard",
+    "region": "NA",
+    "platform": "X1",
+    "ms_product_id": "BNML23T1PNZ9",
+    "release_year": 2017,
+    "d2d_status": "YES"
+  },
+  {
+    "barcode": "722674240420",
+    "format": "UPC-A",
+    "title": "BLEACH Rebirth of Souls",
+    "edition": "Standard",
+    "region": "NA",
+    "platform": "XS",
+    "ms_product_id": "9PJK7WPHWM8L",
+    "release_year": 2025,
+    "d2d_status": "NO"
+  },
+  {
+    "barcode": "812872019536",
+    "format": "UPC-A",
+    "title": "Bloodstained: Ritual of the Night (X1)",
+    "edition": "Standard",
+    "region": "NA",
+    "platform": "X1",
+    "ms_product_id": "9P9K78101LCW",
+    "release_year": 2019,
+    "d2d_status": "YES"
+  },
+  {
+    "barcode": "811949036742",
+    "format": "UPC-A",
+    "title": "Bomb Rush Cyberfunk",
+    "edition": "Standard",
+    "region": "NA",
+    "platform": "XS",
+    "ms_product_id": "9PN0WRT1ZFJ2",
+    "release_year": 2023,
+    "d2d_status": "YES"
+  },
+  {
+    "barcode": "710425595509",
+    "format": "UPC-A",
+    "title": "Borderlands 3",
+    "edition": "Standard",
+    "region": "LATAM",
+    "platform": "X1",
+    "ms_product_id": "C34NB0F1B5WQ",
+    "release_year": 2019,
+    "d2d_status": "YES"
+  },
+  {
+    "barcode": "710425594946",
+    "format": "UPC-A",
+    "title": "Borderlands 3",
+    "edition": "Standard",
+    "region": "NA",
+    "platform": "X1",
+    "ms_product_id": "C34NB0F1B5WQ",
+    "release_year": 2019,
+    "d2d_status": "YES"
+  },
+  {
     "barcode": "710425595226",
     "format": "UPC-A",
     "title": "Borderlands 3",
@@ -228,6 +547,28 @@
     "platform": "X1",
     "ms_product_id": "C34NB0F1B5WQ",
     "release_year": 2019,
+    "d2d_status": "YES"
+  },
+  {
+    "barcode": "710425693410",
+    "format": "UPC-A",
+    "title": "Borderlands 4",
+    "edition": "Standard",
+    "region": "NA",
+    "platform": "XS",
+    "ms_product_id": "9MX6HKF5647G",
+    "release_year": 2025,
+    "d2d_status": "YES"
+  },
+  {
+    "barcode": "819338022444",
+    "format": "UPC-A",
+    "title": "Bratz: Flaunt Your Fashion",
+    "edition": "Standard",
+    "region": "NA",
+    "platform": "X1",
+    "ms_product_id": "9P2645MZWPNM",
+    "release_year": 2022,
     "d2d_status": "YES"
   },
   {
@@ -261,6 +602,83 @@
     "platform": "X1",
     "ms_product_id": "C5BH6MG77VT5",
     "release_year": 2014,
+    "d2d_status": "YES"
+  },
+  {
+    "barcode": "047875882317",
+    "format": "UPC-A",
+    "title": "Call of Duty: Black Ops 4",
+    "edition": "Standard",
+    "region": "LATAM",
+    "platform": "X1",
+    "ms_product_id": "C19N0723PHFL",
+    "release_year": 2018,
+    "d2d_status": "YES"
+  },
+  {
+    "barcode": "047875882294",
+    "format": "UPC-A",
+    "title": "Call of Duty: Black Ops 4",
+    "edition": "Standard",
+    "region": "NA",
+    "platform": "X1",
+    "ms_product_id": "C19N0723PHFL",
+    "release_year": 2018,
+    "d2d_status": "YES"
+  },
+  {
+    "barcode": "196388433742",
+    "format": "UPC-A",
+    "title": "Call of Duty: Black Ops 6",
+    "edition": "Standard",
+    "region": "LATAM",
+    "platform": "XS",
+    "ms_product_id": "9P22THR57FV7",
+    "release_year": 2026,
+    "d2d_status": "YES"
+  },
+  {
+    "barcode": "047875101173",
+    "format": "UPC-A",
+    "title": "Call of Duty: Black Ops Cold War (X1)",
+    "edition": "Standard",
+    "region": "LATAM",
+    "platform": "XS",
+    "ms_product_id": "9NPLRJ9CC870",
+    "release_year": 2020,
+    "d2d_status": "YES"
+  },
+  {
+    "barcode": "047875885004",
+    "format": "UPC-A",
+    "title": "Call of Duty: Black Ops Cold War (X1)",
+    "edition": "Standard",
+    "region": "LATAM",
+    "platform": "X1",
+    "ms_product_id": "9NPLRJ9CC870",
+    "release_year": 2020,
+    "d2d_status": "YES"
+  },
+  {
+    "barcode": "047875101159",
+    "format": "UPC-A",
+    "title": "Call of Duty: Black Ops Cold War (X1)",
+    "edition": "Standard",
+    "region": "NA",
+    "platform": "XS",
+    "ms_product_id": "9NPLRJ9CC870",
+    "release_year": 2020,
+    "d2d_status": "YES"
+  },
+  {
+    "barcode": "047875884977",
+    "format": "UPC-A",
+    "title": "Call of Duty: Black Ops Cold War (X1)",
+    "edition": "Standard",
+    "region": "NA",
+    "platform": "X1",
+    "ms_product_id": "9NPLRJ9CC870",
+    "release_year": 2020,
     "d2d_status": "YES"
   },
   {
@@ -308,6 +726,17 @@
     "d2d_status": "YES"
   },
   {
+    "barcode": "047875103610",
+    "format": "UPC-A",
+    "title": "Call of Duty: Modern Warfare II",
+    "edition": "Standard",
+    "region": "LATAM",
+    "platform": "XS",
+    "ms_product_id": "9N872NBW5XG5",
+    "release_year": 2025,
+    "d2d_status": "YES"
+  },
+  {
     "barcode": "047875103573",
     "format": "UPC-A",
     "title": "Call of Duty: Modern Warfare II",
@@ -315,6 +744,17 @@
     "region": "NA",
     "platform": "X1",
     "ms_product_id": "9N872NBW5XG5",
+    "release_year": 2025,
+    "d2d_status": "YES"
+  },
+  {
+    "barcode": "047875104808",
+    "format": "UPC-A",
+    "title": "Call of Duty: Modern Warfare III",
+    "edition": "Standard",
+    "region": "LATAM",
+    "platform": "XS",
+    "ms_product_id": "9PMFDKG5F9R7",
     "release_year": 2025,
     "d2d_status": "YES"
   },
@@ -330,6 +770,105 @@
     "d2d_status": "YES"
   },
   {
+    "barcode": "047875880757",
+    "format": "UPC-A",
+    "title": "Call of Duty: Modern Warfare Remastered (X1)",
+    "edition": "Standard",
+    "region": "NA",
+    "platform": "X1",
+    "ms_product_id": "BQLMFLL88BSW",
+    "release_year": 2016,
+    "d2d_status": "YES"
+  },
+  {
+    "barcode": "047875102705",
+    "format": "UPC-A",
+    "title": "Call of Duty: Vanguard (X1)",
+    "edition": "Standard",
+    "region": "LATAM",
+    "platform": "X1",
+    "ms_product_id": "9PHP6HF58MB5",
+    "release_year": 2021,
+    "d2d_status": "YES"
+  },
+  {
+    "barcode": "047875102712",
+    "format": "UPC-A",
+    "title": "Call of Duty: Vanguard (X1)",
+    "edition": "Standard",
+    "region": "LATAM",
+    "platform": "XS",
+    "ms_product_id": "9PHP6HF58MB5",
+    "release_year": 2021,
+    "d2d_status": "YES"
+  },
+  {
+    "barcode": "710425594762",
+    "format": "UPC-A",
+    "title": "Carnival Games",
+    "edition": "Standard",
+    "region": "NA",
+    "platform": "X1",
+    "ms_product_id": "BS6CMVNFF1VB",
+    "release_year": 2018,
+    "d2d_status": "YES"
+  },
+  {
+    "barcode": "819335029903",
+    "format": "UPC-A",
+    "title": "Children of Morta",
+    "edition": "Standard",
+    "region": "NA",
+    "platform": "X1",
+    "ms_product_id": "9P675WH90SB4",
+    "release_year": 2019,
+    "d2d_status": "YES"
+  },
+  {
+    "barcode": "810110660007",
+    "format": "UPC-A",
+    "title": "Cobra Kai 2: Dojos Rising",
+    "edition": "Standard",
+    "region": "NA",
+    "platform": "XS",
+    "ms_product_id": "9NP4WZNSN0NN",
+    "release_year": 2022,
+    "d2d_status": "YES"
+  },
+  {
+    "barcode": "722674221016",
+    "format": "UPC-A",
+    "title": "CODE VEIN",
+    "edition": "Standard",
+    "region": "LATAM",
+    "platform": "X1",
+    "ms_product_id": "C4Q7K19Q0VBZ",
+    "release_year": 2019,
+    "d2d_status": "NO"
+  },
+  {
+    "barcode": "722674220736",
+    "format": "UPC-A",
+    "title": "CODE VEIN",
+    "edition": "Standard",
+    "region": "NA",
+    "platform": "X1",
+    "ms_product_id": "C4Q7K19Q0VBZ",
+    "release_year": 2019,
+    "d2d_status": "NO"
+  },
+  {
+    "barcode": "083717302544",
+    "format": "UPC-A",
+    "title": "CONTRA: ROGUE CORPS",
+    "edition": "Standard",
+    "region": "NA",
+    "platform": "X1",
+    "ms_product_id": "9MWM1C56H8HB",
+    "release_year": 2019,
+    "d2d_status": "YES"
+  },
+  {
     "barcode": "812872012216",
     "format": "UPC-A",
     "title": "Control (SX)",
@@ -338,6 +877,28 @@
     "platform": "XS",
     "ms_product_id": "9P4D0K92BM7V",
     "release_year": 2021,
+    "d2d_status": "YES"
+  },
+  {
+    "barcode": "047875785526",
+    "format": "UPC-A",
+    "title": "Crash Bandicoot 4: It’s About Time",
+    "edition": "Standard",
+    "region": "LATAM",
+    "platform": "X1",
+    "ms_product_id": "9PL64T7LZDN9",
+    "release_year": 2020,
+    "d2d_status": "YES"
+  },
+  {
+    "barcode": "047875785502",
+    "format": "UPC-A",
+    "title": "Crash Bandicoot 4: It’s About Time",
+    "edition": "Standard",
+    "region": "NA",
+    "platform": "X1",
+    "ms_product_id": "9PL64T7LZDN9",
+    "release_year": 2020,
     "d2d_status": "YES"
   },
   {
@@ -371,6 +932,61 @@
     "platform": "X1",
     "ms_product_id": "C27XPR5XDMFT",
     "release_year": 2018,
+    "d2d_status": "YES"
+  },
+  {
+    "barcode": "047875883956",
+    "format": "UPC-A",
+    "title": "Crash Team Racing Nitro-Fueled",
+    "edition": "Standard",
+    "region": "LATAM",
+    "platform": "X1",
+    "ms_product_id": "BWM6WTKKGQLC",
+    "release_year": 2019,
+    "d2d_status": "YES"
+  },
+  {
+    "barcode": "047875883932",
+    "format": "UPC-A",
+    "title": "Crash Team Racing Nitro-Fueled",
+    "edition": "Standard",
+    "region": "NA",
+    "platform": "X1",
+    "ms_product_id": "BWM6WTKKGQLC",
+    "release_year": 2019,
+    "d2d_status": "YES"
+  },
+  {
+    "barcode": "047875104990",
+    "format": "UPC-A",
+    "title": "Crash Team Rumble",
+    "edition": "Deluxe Edition",
+    "region": "LATAM",
+    "platform": "XS",
+    "ms_product_id": "9NZRCG3291RW",
+    "release_year": 2023,
+    "d2d_status": "YES"
+  },
+  {
+    "barcode": "047875104969",
+    "format": "UPC-A",
+    "title": "Crash Team Rumble",
+    "edition": "Deluxe Edition",
+    "region": "NA",
+    "platform": "XS",
+    "ms_product_id": "9NZRCG3291RW",
+    "release_year": 2023,
+    "d2d_status": "YES"
+  },
+  {
+    "barcode": "810086924110",
+    "format": "UPC-A",
+    "title": "Crimson Desert",
+    "edition": "Standard",
+    "region": "NA",
+    "platform": "XS",
+    "ms_product_id": "9NG592G0W474",
+    "release_year": 2025,
     "d2d_status": "YES"
   },
   {
@@ -418,6 +1034,39 @@
     "d2d_status": "YES"
   },
   {
+    "barcode": "816819015551",
+    "format": "UPC-A",
+    "title": "DAKAR 18",
+    "edition": "Standard",
+    "region": "LATAM",
+    "platform": "X1",
+    "ms_product_id": "C13B30356JXW",
+    "release_year": 2018,
+    "d2d_status": "YES"
+  },
+  {
+    "barcode": "764460630459",
+    "format": "UPC-A",
+    "title": "Dakar Desert Rally",
+    "edition": "Standard",
+    "region": "NA",
+    "platform": "XS",
+    "ms_product_id": "9MSQ62J678QF",
+    "release_year": 2022,
+    "d2d_status": "YES"
+  },
+  {
+    "barcode": "722674220903",
+    "format": "UPC-A",
+    "title": "Dark Souls: Remastered",
+    "edition": "Standard",
+    "region": "NA",
+    "platform": "X1",
+    "ms_product_id": "BS18VCF4NLQ9",
+    "release_year": 2018,
+    "d2d_status": "YES"
+  },
+  {
     "barcode": "9120080071484",
     "format": "EAN-13",
     "title": "de Blob",
@@ -426,6 +1075,39 @@
     "platform": "X1",
     "ms_product_id": "C092FLK91X41",
     "release_year": 2017,
+    "d2d_status": "YES"
+  },
+  {
+    "barcode": "810086921638",
+    "format": "UPC-A",
+    "title": "Dead Island 2 (X1)",
+    "edition": "Day One Edition",
+    "region": "NA",
+    "platform": "X1_XS",
+    "ms_product_id": "C3L4J3H7H12R",
+    "release_year": 2023,
+    "d2d_status": "YES"
+  },
+  {
+    "barcode": "013388550166",
+    "format": "UPC-A",
+    "title": "Dead Rising (X1)",
+    "edition": "Standard",
+    "region": "NA",
+    "platform": "X1",
+    "ms_product_id": "BZV7W98B3XN4",
+    "release_year": 2016,
+    "d2d_status": "YES"
+  },
+  {
+    "barcode": "889842148527",
+    "format": "UPC-A",
+    "title": "Dead Rising 4 (X1)",
+    "edition": "Standard",
+    "region": "NA",
+    "platform": "X1",
+    "ms_product_id": "C2JDCLLLBK1W",
+    "release_year": 2016,
     "d2d_status": "YES"
   },
   {
@@ -451,6 +1133,61 @@
     "d2d_status": "YES"
   },
   {
+    "barcode": "014633381092",
+    "format": "UPC-A",
+    "title": "Dead Space",
+    "edition": "Standard",
+    "region": "NA",
+    "platform": "XS",
+    "ms_product_id": "9NLB6V0GNC9P",
+    "release_year": 2023,
+    "d2d_status": "YES"
+  },
+  {
+    "barcode": "010086642094",
+    "format": "UPC-A",
+    "title": "Demon Slayer -Kimetsu no Yaiba- The Hinokami Chronicles",
+    "edition": "Standard",
+    "region": "NA",
+    "platform": "XS",
+    "ms_product_id": "9NVH4XG38T95",
+    "release_year": 2021,
+    "d2d_status": "NO"
+  },
+  {
+    "barcode": "047875880986",
+    "format": "UPC-A",
+    "title": "Destiny 2",
+    "edition": "Standard",
+    "region": "NA",
+    "platform": "X1",
+    "ms_product_id": "BPQ955FQFPH6",
+    "release_year": 2017,
+    "d2d_status": "NO"
+  },
+  {
+    "barcode": "013388550418",
+    "format": "UPC-A",
+    "title": "Devil May Cry 5",
+    "edition": "Standard",
+    "region": "NA",
+    "platform": "X1",
+    "ms_product_id": "BNLG5J5KDVJ3",
+    "release_year": 2019,
+    "d2d_status": "YES"
+  },
+  {
+    "barcode": "013388550357",
+    "format": "UPC-A",
+    "title": "Devil May Cry HD Collection",
+    "edition": "Standard",
+    "region": "NA",
+    "platform": "X1",
+    "ms_product_id": "BVNRFF9XJ6KM",
+    "release_year": 2018,
+    "d2d_status": "YES"
+  },
+  {
     "barcode": "047875104006",
     "format": "UPC-A",
     "title": "Diablo IV",
@@ -459,6 +1196,61 @@
     "platform": "X1",
     "ms_product_id": "9NQRCD3W41L3",
     "release_year": 2023,
+    "d2d_status": "YES"
+  },
+  {
+    "barcode": "722674240383",
+    "format": "UPC-A",
+    "title": "Digimon Story Time Stranger",
+    "edition": "Standard",
+    "region": "NA",
+    "platform": "XS",
+    "ms_product_id": "9P54L8DTLC55",
+    "release_year": 2025,
+    "d2d_status": "NO"
+  },
+  {
+    "barcode": "722674550970",
+    "format": "UPC-A",
+    "title": "Digimon Story Time Stranger",
+    "edition": "Ultimate Edition",
+    "region": "NA",
+    "platform": "XS",
+    "ms_product_id": "9P54L8DTLC55",
+    "release_year": 2025,
+    "d2d_status": "NO"
+  },
+  {
+    "barcode": "722674221610",
+    "format": "UPC-A",
+    "title": "Digimon Survive",
+    "edition": "Standard",
+    "region": "NA",
+    "platform": "X1",
+    "ms_product_id": "BWPHJ8LR0MG6",
+    "release_year": 2022,
+    "d2d_status": "NO"
+  },
+  {
+    "barcode": "093155171121",
+    "format": "UPC-A",
+    "title": "Dishonored 2 (X1)",
+    "edition": "Standard",
+    "region": "LATAM",
+    "platform": "X1",
+    "ms_product_id": "BSZM480TSWGP",
+    "release_year": 2016,
+    "d2d_status": "YES"
+  },
+  {
+    "barcode": "093155171329",
+    "format": "UPC-A",
+    "title": "Dishonored 2 (X1)",
+    "edition": "Standard",
+    "region": "NA",
+    "platform": "X1",
+    "ms_product_id": "BSZM480TSWGP",
+    "release_year": 2016,
     "d2d_status": "YES"
   },
   {
@@ -471,6 +1263,17 @@
     "ms_product_id": "BQHND302X8ZV",
     "release_year": 2014,
     "d2d_status": "NO"
+  },
+  {
+    "barcode": "889842226430",
+    "format": "UPC-A",
+    "title": "Disneyland Adventures (X1)",
+    "edition": "Standard",
+    "region": "NA",
+    "platform": "X1",
+    "ms_product_id": "9N6Z8DQXSQWH",
+    "release_year": 2017,
+    "d2d_status": "YES"
   },
   {
     "barcode": "093155174146",
@@ -495,6 +1298,105 @@
     "d2d_status": "YES"
   },
   {
+    "barcode": "722674240574",
+    "format": "UPC-A",
+    "title": "DRAGON BALL Sparking! ZERO",
+    "edition": "Standard",
+    "region": "LATAM",
+    "platform": "XS",
+    "ms_product_id": "9N7XMJJHNFC3",
+    "release_year": 2024,
+    "d2d_status": "UNKNOWN"
+  },
+  {
+    "barcode": "722674220699",
+    "format": "UPC-A",
+    "title": "DRAGON BALL XENOVERSE 2",
+    "edition": "Standard",
+    "region": "LATAM",
+    "platform": "X1",
+    "ms_product_id": "BX03760D0QGN",
+    "release_year": 2016,
+    "d2d_status": "NO"
+  },
+  {
+    "barcode": "722674240826",
+    "format": "UPC-A",
+    "title": "DRAGON BALL XENOVERSE 2",
+    "edition": "Standard",
+    "region": "NA",
+    "platform": "XS",
+    "ms_product_id": "BX03760D0QGN",
+    "release_year": 2016,
+    "d2d_status": "NO"
+  },
+  {
+    "barcode": "722674221788",
+    "format": "UPC-A",
+    "title": "DRAGON BALL Z: KAKAROT",
+    "edition": "Standard",
+    "region": "LATAM",
+    "platform": "X1",
+    "ms_product_id": "BT5X0XGCWGD6",
+    "release_year": 2020,
+    "d2d_status": "NO"
+  },
+  {
+    "barcode": "722674240819",
+    "format": "UPC-A",
+    "title": "DRAGON BALL Z: KAKAROT",
+    "edition": "Standard",
+    "region": "NA",
+    "platform": "XS",
+    "ms_product_id": "BT5X0XGCWGD6",
+    "release_year": 2020,
+    "d2d_status": "NO"
+  },
+  {
+    "barcode": "722674240857",
+    "format": "UPC-A",
+    "title": "DRAGON BALL: THE BREAKERS",
+    "edition": "Standard",
+    "region": "NA",
+    "platform": "X1",
+    "ms_product_id": "9NW5BHKZ45CL",
+    "release_year": 2022,
+    "d2d_status": "NO"
+  },
+  {
+    "barcode": "013388570102",
+    "format": "UPC-A",
+    "title": "Dragon's Dogma 2",
+    "edition": "Standard",
+    "region": "NA",
+    "platform": "XS",
+    "ms_product_id": "9PJQMBMJ3154",
+    "release_year": 2024,
+    "d2d_status": "YES"
+  },
+  {
+    "barcode": "013388550081",
+    "format": "UPC-A",
+    "title": "Dragon's Dogma: Dark Arisen",
+    "edition": "Standard",
+    "region": "NA",
+    "platform": "X1",
+    "ms_product_id": "BNGT6SZBFM2T",
+    "release_year": 2017,
+    "d2d_status": "YES"
+  },
+  {
+    "barcode": "810110660809",
+    "format": "UPC-A",
+    "title": "DreamWorks All-Star Kart Racing",
+    "edition": "Standard",
+    "region": "NA",
+    "platform": "XS",
+    "ms_product_id": "9PNGB0WCM4BQ",
+    "release_year": 2023,
+    "d2d_status": "YES"
+  },
+  {
     "barcode": "883929356089",
     "format": "UPC-A",
     "title": "Dying Light",
@@ -506,12 +1408,45 @@
     "d2d_status": "YES"
   },
   {
+    "barcode": "040198003506",
+    "format": "UPC-A",
+    "title": "DYNASTY WARRIORS: ORIGINS",
+    "edition": "Standard",
+    "region": "NA",
+    "platform": "XS",
+    "ms_product_id": "9P5HJQNX53XJ",
+    "release_year": 2025,
+    "d2d_status": "YES"
+  },
+  {
+    "barcode": "014633749212",
+    "format": "UPC-A",
+    "title": "EA SPORTS FC 24 Xbox One",
+    "edition": "Standard",
+    "region": "LATAM",
+    "platform": "XS",
+    "ms_product_id": "9P5H37NXML9D",
+    "release_year": 2023,
+    "d2d_status": "YES"
+  },
+  {
     "barcode": "014633384871",
     "format": "UPC-A",
     "title": "EA SPORTS FC 25",
     "edition": "Standard",
     "region": "NA",
     "platform": "X1_XS",
+    "ms_product_id": "",
+    "release_year": null,
+    "d2d_status": "UNKNOWN"
+  },
+  {
+    "barcode": "014633750584",
+    "format": "UPC-A",
+    "title": "EA SPORTS FC 26",
+    "edition": "Standard",
+    "region": "LATAM",
+    "platform": "XS",
     "ms_product_id": "",
     "release_year": null,
     "d2d_status": "UNKNOWN"
@@ -550,11 +1485,66 @@
     "d2d_status": "YES"
   },
   {
+    "barcode": "722674550758",
+    "format": "UPC-A",
+    "title": "ELDEN RING NIGHTREIGN",
+    "edition": "Deluxe Edition",
+    "region": "NA",
+    "platform": "XS",
+    "ms_product_id": "9PJ22QNVCZ3G",
+    "release_year": 2025,
+    "d2d_status": "YES"
+  },
+  {
+    "barcode": "722674240567",
+    "format": "UPC-A",
+    "title": "ELDEN RING NIGHTREIGN",
+    "edition": "Standard",
+    "region": "NA",
+    "platform": "XS",
+    "ms_product_id": "9PJ22QNVCZ3G",
+    "release_year": 2025,
+    "d2d_status": "YES"
+  },
+  {
+    "barcode": "812303017223",
+    "format": "UPC-A",
+    "title": "Evil Dead: The Game",
+    "edition": "Standard",
+    "region": "NA",
+    "platform": "X1",
+    "ms_product_id": "9PD4JFNZCZ90",
+    "release_year": 2022,
+    "d2d_status": "YES"
+  },
+  {
+    "barcode": "859529007683",
+    "format": "UPC-A",
+    "title": "Evil West",
+    "edition": "Standard",
+    "region": "NA",
+    "platform": "X1",
+    "ms_product_id": "9MW581HCJPM6",
+    "release_year": 2022,
+    "d2d_status": "YES"
+  },
+  {
     "barcode": "710425493782",
     "format": "UPC-A",
     "title": "Evolve",
     "edition": "",
     "region": "",
+    "platform": "X1",
+    "ms_product_id": "",
+    "release_year": 2015,
+    "d2d_status": "YES"
+  },
+  {
+    "barcode": "710425495014",
+    "format": "UPC-A",
+    "title": "Evolve",
+    "edition": "Standard",
+    "region": "LATAM",
     "platform": "X1",
     "ms_product_id": "",
     "release_year": 2015,
@@ -583,6 +1573,105 @@
     "d2d_status": "YES"
   },
   {
+    "barcode": "013388570058",
+    "format": "UPC-A",
+    "title": "Exoprimal",
+    "edition": "Standard",
+    "region": "NA",
+    "platform": "XS",
+    "ms_product_id": "9NMFRHJX5JCZ",
+    "release_year": 2023,
+    "d2d_status": "YES"
+  },
+  {
+    "barcode": "722674220231",
+    "format": "UPC-A",
+    "title": "F1 2015",
+    "edition": "Standard",
+    "region": "LATAM",
+    "platform": "X1",
+    "ms_product_id": "BRQ7QHZDWV1C",
+    "release_year": 2015,
+    "d2d_status": "YES"
+  },
+  {
+    "barcode": "816819013472",
+    "format": "UPC-A",
+    "title": "F1 2016",
+    "edition": "Limited Edition",
+    "region": "NA",
+    "platform": "X1",
+    "ms_product_id": "BNZJ3XP0DJ52",
+    "release_year": 2016,
+    "d2d_status": "YES"
+  },
+  {
+    "barcode": "816819014431",
+    "format": "UPC-A",
+    "title": "F1 2017",
+    "edition": "Standard",
+    "region": "NA",
+    "platform": "X1",
+    "ms_product_id": "C0HJ4C6S1GLH",
+    "release_year": 2017,
+    "d2d_status": "YES"
+  },
+  {
+    "barcode": "816819016367",
+    "format": "UPC-A",
+    "title": "F1 2019 (X1)",
+    "edition": "Anniversary Edition",
+    "region": "NA",
+    "platform": "X1",
+    "ms_product_id": "BP4H9HD3FSWB",
+    "release_year": 2019,
+    "d2d_status": "YES"
+  },
+  {
+    "barcode": "014633746921",
+    "format": "UPC-A",
+    "title": "F1 2021",
+    "edition": "Standard",
+    "region": "LATAM",
+    "platform": "XS",
+    "ms_product_id": "9N6J02VPG635",
+    "release_year": 2021,
+    "d2d_status": "YES"
+  },
+  {
+    "barcode": "014633382631",
+    "format": "UPC-A",
+    "title": "F1 22",
+    "edition": "Standard",
+    "region": "LATAM",
+    "platform": "X1_XS",
+    "ms_product_id": "9N79LGZV5GHB",
+    "release_year": 2022,
+    "d2d_status": "YES"
+  },
+  {
+    "barcode": "014633747904",
+    "format": "UPC-A",
+    "title": "F1 22",
+    "edition": "Standard",
+    "region": "LATAM",
+    "platform": "X1",
+    "ms_product_id": "9N79LGZV5GHB",
+    "release_year": 2022,
+    "d2d_status": "YES"
+  },
+  {
+    "barcode": "014633384611",
+    "format": "UPC-A",
+    "title": "F1 24",
+    "edition": "Standard",
+    "region": "LATAM",
+    "platform": "XS",
+    "ms_product_id": "9PLVVTDHS1P0",
+    "release_year": 2024,
+    "d2d_status": "YES"
+  },
+  {
     "barcode": "093155172517",
     "format": "UPC-A",
     "title": "Fallout 4 (X1)",
@@ -605,6 +1694,61 @@
     "d2d_status": "NO"
   },
   {
+    "barcode": "093155173040",
+    "format": "UPC-A",
+    "title": "Fallout 76",
+    "edition": "Standard",
+    "region": "NA",
+    "platform": "X1",
+    "ms_product_id": "BS6WJ2L56B10",
+    "release_year": 2018,
+    "d2d_status": "NO"
+  },
+  {
+    "barcode": "887256300708",
+    "format": "UPC-A",
+    "title": "Far Cry 4 (X1)",
+    "edition": "Standard",
+    "region": "LATAM",
+    "platform": "X1",
+    "ms_product_id": "C0KJ40T9QD86",
+    "release_year": 2014,
+    "d2d_status": "YES"
+  },
+  {
+    "barcode": "887256015879",
+    "format": "UPC-A",
+    "title": "Far Cry 4 (X1)",
+    "edition": "Complete Edition",
+    "region": "NA",
+    "platform": "X1",
+    "ms_product_id": "C0KJ40T9QD86",
+    "release_year": 2014,
+    "d2d_status": "YES"
+  },
+  {
+    "barcode": "887256300616",
+    "format": "UPC-A",
+    "title": "Far Cry 4 (X1)",
+    "edition": "Standard",
+    "region": "NA",
+    "platform": "X1",
+    "ms_product_id": "C0KJ40T9QD86",
+    "release_year": 2014,
+    "d2d_status": "YES"
+  },
+  {
+    "barcode": "887256028923",
+    "format": "UPC-A",
+    "title": "Far Cry 5",
+    "edition": "Standard",
+    "region": "LATAM",
+    "platform": "X1",
+    "ms_product_id": "BR7X7MVBBQKM",
+    "release_year": 2018,
+    "d2d_status": "YES"
+  },
+  {
     "barcode": "887256028527",
     "format": "UPC-A",
     "title": "Far Cry 5",
@@ -613,6 +1757,17 @@
     "platform": "X1",
     "ms_product_id": "BR7X7MVBBQKM",
     "release_year": 2018,
+    "d2d_status": "YES"
+  },
+  {
+    "barcode": "887256110499",
+    "format": "UPC-A",
+    "title": "Far Cry 6",
+    "edition": "Standard",
+    "region": "LATAM",
+    "platform": "XS",
+    "ms_product_id": "9PBNGCVBGML0",
+    "release_year": 2021,
     "d2d_status": "YES"
   },
   {
@@ -627,6 +1782,17 @@
     "d2d_status": "YES"
   },
   {
+    "barcode": "887256110451",
+    "format": "UPC-A",
+    "title": "Far Cry 6",
+    "edition": "Standard",
+    "region": "NA",
+    "platform": "X1_XS",
+    "ms_product_id": "9PBNGCVBGML0",
+    "release_year": 2021,
+    "d2d_status": "YES"
+  },
+  {
     "barcode": "887256110468",
     "format": "UPC-A",
     "title": "Far Cry 6",
@@ -635,6 +1801,50 @@
     "platform": "X1",
     "ms_product_id": "9PBNGCVBGML0",
     "release_year": 2021,
+    "d2d_status": "YES"
+  },
+  {
+    "barcode": "854952003158",
+    "format": "UPC-A",
+    "title": "Farming Simulator 15 (X1)",
+    "edition": "Standard",
+    "region": "NA",
+    "platform": "X1",
+    "ms_product_id": "C1NJFJM3FPWN",
+    "release_year": 2015,
+    "d2d_status": "YES"
+  },
+  {
+    "barcode": "884095202125",
+    "format": "UPC-A",
+    "title": "Farming Simulator 22 (X1)",
+    "edition": "Standard",
+    "region": "LATAM",
+    "platform": "XS",
+    "ms_product_id": "9P6SRW1HVW9K",
+    "release_year": 2021,
+    "d2d_status": "YES"
+  },
+  {
+    "barcode": "819338021621",
+    "format": "UPC-A",
+    "title": "Fast & Furious: Spy Racers Rise of SH1FT3R",
+    "edition": "Standard",
+    "region": "NA",
+    "platform": "X1",
+    "ms_product_id": "9NGVH608DGS4",
+    "release_year": 2021,
+    "d2d_status": "YES"
+  },
+  {
+    "barcode": "193071153406",
+    "format": "UPC-A",
+    "title": "FATAL FURY: City of the Wolves",
+    "edition": "Special Edition",
+    "region": "NA",
+    "platform": "XS",
+    "ms_product_id": "9P9M35WVGCK9",
+    "release_year": 2026,
     "d2d_status": "YES"
   },
   {
@@ -671,6 +1881,105 @@
     "d2d_status": "YES"
   },
   {
+    "barcode": "014633742541",
+    "format": "UPC-A",
+    "title": "FIFA 22 (SX)",
+    "edition": "Standard",
+    "region": "LATAM",
+    "platform": "XS",
+    "ms_product_id": "9N1CS194W1Q6",
+    "release_year": 2021,
+    "d2d_status": "YES"
+  },
+  {
+    "barcode": "014633742527",
+    "format": "UPC-A",
+    "title": "FIFA 22 (SX)",
+    "edition": "Standard",
+    "region": "NA",
+    "platform": "XS",
+    "ms_product_id": "9N1CS194W1Q6",
+    "release_year": 2021,
+    "d2d_status": "YES"
+  },
+  {
+    "barcode": "014633379259",
+    "format": "UPC-A",
+    "title": "FIFA 23 (X1)",
+    "edition": "Standard",
+    "region": "LATAM",
+    "platform": "X1",
+    "ms_product_id": "9NDDMHZRZ0R6",
+    "release_year": 2022,
+    "d2d_status": "YES"
+  },
+  {
+    "barcode": "014633379341",
+    "format": "UPC-A",
+    "title": "FIFA 23 (X1)",
+    "edition": "Standard",
+    "region": "LATAM",
+    "platform": "XS",
+    "ms_product_id": "9NDDMHZRZ0R6",
+    "release_year": 2022,
+    "d2d_status": "YES"
+  },
+  {
+    "barcode": "014633744583",
+    "format": "UPC-A",
+    "title": "FIFA 23 (X1)",
+    "edition": "Standard",
+    "region": "NA",
+    "platform": "XS",
+    "ms_product_id": "9NDDMHZRZ0R6",
+    "release_year": 2022,
+    "d2d_status": "YES"
+  },
+  {
+    "barcode": "662248922010",
+    "format": "UPC-A",
+    "title": "FINAL FANTASY XII THE ZODIAC AGE (X1)",
+    "edition": "Standard",
+    "region": "NA",
+    "platform": "X1",
+    "ms_product_id": "BXDH919M16G9",
+    "release_year": 2019,
+    "d2d_status": "NO"
+  },
+  {
+    "barcode": "814290015619",
+    "format": "UPC-A",
+    "title": "Fishing Sim World: Pro Tour (X1)",
+    "edition": "Standard",
+    "region": "NA",
+    "platform": "X1",
+    "ms_product_id": "BPR4TX9NRWRW",
+    "release_year": 2018,
+    "d2d_status": "YES"
+  },
+  {
+    "barcode": "887256024147",
+    "format": "UPC-A",
+    "title": "FOR HONOR",
+    "edition": "Standard",
+    "region": "LATAM",
+    "platform": "X1",
+    "ms_product_id": "C3HQKX3B35PD",
+    "release_year": 2017,
+    "d2d_status": "YES"
+  },
+  {
+    "barcode": "889842148251",
+    "format": "UPC-A",
+    "title": "Forza Horizon 3",
+    "edition": "Standard",
+    "region": "NA",
+    "platform": "X1",
+    "ms_product_id": "9NBLGGH1Z7TW",
+    "release_year": 2016,
+    "d2d_status": "NO"
+  },
+  {
     "barcode": "889842889239",
     "format": "UPC-A",
     "title": "Forza Horizon 5",
@@ -680,6 +1989,50 @@
     "ms_product_id": "9NNX1VVR3KNQ",
     "release_year": 2021,
     "d2d_status": "NO"
+  },
+  {
+    "barcode": "811949037787",
+    "format": "UPC-A",
+    "title": "Funko Fusion",
+    "edition": "Standard",
+    "region": "NA",
+    "platform": "X1",
+    "ms_product_id": "9N1DXPFLXWMX",
+    "release_year": 2024,
+    "d2d_status": "YES"
+  },
+  {
+    "barcode": "856131008183",
+    "format": "UPC-A",
+    "title": "G.I. Joe: Operation Blackout",
+    "edition": "Standard",
+    "region": "NA",
+    "platform": "X1",
+    "ms_product_id": "9PD64TCTNMQ9",
+    "release_year": 2020,
+    "d2d_status": "YES"
+  },
+  {
+    "barcode": "811949031525",
+    "format": "UPC-A",
+    "title": "Gang Beasts",
+    "edition": "Standard",
+    "region": "NA",
+    "platform": "X1",
+    "ms_product_id": "BPQZT43FWD49",
+    "release_year": 2019,
+    "d2d_status": "YES"
+  },
+  {
+    "barcode": "810066290433",
+    "format": "UPC-A",
+    "title": "Garfield Lasagna Party",
+    "edition": "Standard",
+    "region": "NA",
+    "platform": "XS",
+    "ms_product_id": "9NMMLXQ11XKL",
+    "release_year": 2022,
+    "d2d_status": "YES"
   },
   {
     "barcode": "889842519099",
@@ -704,6 +2057,50 @@
     "d2d_status": "YES"
   },
   {
+    "barcode": "889842118650",
+    "format": "UPC-A",
+    "title": "Gears of War 4",
+    "edition": "Standard",
+    "region": "NA",
+    "platform": "X1",
+    "ms_product_id": "9NBLGGH4PBBM",
+    "release_year": 2016,
+    "d2d_status": "YES"
+  },
+  {
+    "barcode": "885370429794",
+    "format": "UPC-A",
+    "title": "Gears of War: Judgment",
+    "edition": "Standard",
+    "region": "NA",
+    "platform": "X360_BC",
+    "ms_product_id": "",
+    "release_year": null,
+    "d2d_status": "UNKNOWN"
+  },
+  {
+    "barcode": "885370949896",
+    "format": "UPC-A",
+    "title": "Gears of War: Ultimate Edition (X1)",
+    "edition": "Standard",
+    "region": "NA",
+    "platform": "X1",
+    "ms_product_id": "BQT21VXFS52F",
+    "release_year": 2015,
+    "d2d_status": "YES"
+  },
+  {
+    "barcode": "883929793655",
+    "format": "UPC-A",
+    "title": "Gotham Knights",
+    "edition": "Standard",
+    "region": "LATAM",
+    "platform": "XS",
+    "ms_product_id": "BT3611GR00CQ",
+    "release_year": 2022,
+    "d2d_status": "YES"
+  },
+  {
     "barcode": "710425598654",
     "format": "UPC-A",
     "title": "Grand Theft Auto V (SX)",
@@ -712,6 +2109,50 @@
     "platform": "XS",
     "ms_product_id": "9P079R5LGV4T",
     "release_year": 2022,
+    "d2d_status": "YES"
+  },
+  {
+    "barcode": "710425590375",
+    "format": "UPC-A",
+    "title": "Grand Theft Auto V (X1)",
+    "edition": "Premium Edition",
+    "region": "LATAM",
+    "platform": "X1",
+    "ms_product_id": "BPJ686W6S0NH",
+    "release_year": 2014,
+    "d2d_status": "YES"
+  },
+  {
+    "barcode": "710425590337",
+    "format": "UPC-A",
+    "title": "Grand Theft Auto V (X1)",
+    "edition": "Premium Edition",
+    "region": "NA",
+    "platform": "X1",
+    "ms_product_id": "BPJ686W6S0NH",
+    "release_year": 2014,
+    "d2d_status": "YES"
+  },
+  {
+    "barcode": "710425494512",
+    "format": "UPC-A",
+    "title": "Grand Theft Auto V (X1)",
+    "edition": "Standard",
+    "region": "NA",
+    "platform": "X1",
+    "ms_product_id": "BPJ686W6S0NH",
+    "release_year": 2014,
+    "d2d_status": "YES"
+  },
+  {
+    "barcode": "710425597879",
+    "format": "UPC-A",
+    "title": "Hades",
+    "edition": "Standard",
+    "region": "NA",
+    "platform": "X1_XS",
+    "ms_product_id": "9P8DL6W0JBB8",
+    "release_year": 2021,
     "d2d_status": "YES"
   },
   {
@@ -759,6 +2200,17 @@
     "d2d_status": "YES"
   },
   {
+    "barcode": "196388813292",
+    "format": "UPC-A",
+    "title": "Halo: Campaign Evolved",
+    "edition": "Standard",
+    "region": "LATAM",
+    "platform": "XS",
+    "ms_product_id": "9N683TDT5M7R",
+    "release_year": 2026,
+    "d2d_status": "YES"
+  },
+  {
     "barcode": "885370863659",
     "format": "UPC-A",
     "title": "Halo: The Master Chief Collection",
@@ -770,11 +2222,143 @@
     "d2d_status": "YES"
   },
   {
+    "barcode": "719593190011",
+    "format": "UPC-A",
+    "title": "Harvest Moon: One World",
+    "edition": "Standard",
+    "region": "NA",
+    "platform": "X1",
+    "ms_product_id": "9NZMVQ772FX4",
+    "release_year": 2021,
+    "d2d_status": "YES"
+  },
+  {
+    "barcode": "719593210016",
+    "format": "UPC-A",
+    "title": "Harvest Moon: The Winds of Anthos",
+    "edition": "Standard",
+    "region": "NA",
+    "platform": "XS",
+    "ms_product_id": "9PF0QP2LQZ2T",
+    "release_year": 2023,
+    "d2d_status": "YES"
+  },
+  {
+    "barcode": "850942007458",
+    "format": "UPC-A",
+    "title": "Hello Neighbor",
+    "edition": "Standard",
+    "region": "NA",
+    "platform": "X1",
+    "ms_product_id": "C0G1L18DT97K",
+    "release_year": 2017,
+    "d2d_status": "YES"
+  },
+  {
+    "barcode": "850942007632",
+    "format": "UPC-A",
+    "title": "Hello Neighbor: Hide and Seek",
+    "edition": "Standard",
+    "region": "NA",
+    "platform": "X1",
+    "ms_product_id": "9N0HKBMZKC15",
+    "release_year": 2018,
+    "d2d_status": "YES"
+  },
+  {
+    "barcode": "883929639564",
+    "format": "UPC-A",
+    "title": "HITMAN 2",
+    "edition": "Standard",
+    "region": "NA",
+    "platform": "X1",
+    "ms_product_id": "C16P53HZ1LTZ",
+    "release_year": 2018,
+    "d2d_status": "YES"
+  },
+  {
+    "barcode": "883929730698",
+    "format": "UPC-A",
+    "title": "Hogwarts Legacy Xbox One Version",
+    "edition": "Standard",
+    "region": "LATAM",
+    "platform": "X1",
+    "ms_product_id": "9NK4NTBFWW81",
+    "release_year": 2023,
+    "d2d_status": "YES"
+  },
+  {
+    "barcode": "816819011850",
+    "format": "UPC-A",
+    "title": "Homefront: The Revolution",
+    "edition": "Standard",
+    "region": "LATAM",
+    "platform": "X1",
+    "ms_product_id": "BRGLM9V090GW",
+    "release_year": 2016,
+    "d2d_status": "YES"
+  },
+  {
+    "barcode": "810086922253",
+    "format": "UPC-A",
+    "title": "HOT WHEELS UNLEASHED 2 - Turbocharged",
+    "edition": "Standard",
+    "region": "NA",
+    "platform": "XS",
+    "ms_product_id": "9MWDKL3SD6D9",
+    "release_year": 2023,
+    "d2d_status": "YES"
+  },
+  {
+    "barcode": "812303016714",
+    "format": "UPC-A",
+    "title": "Human Fall Flat",
+    "edition": "Anniversary Edition",
+    "region": "NA",
+    "platform": "XS",
+    "ms_product_id": "BSMZH25V6V46",
+    "release_year": 2017,
+    "d2d_status": "PARTIAL"
+  },
+  {
+    "barcode": "014633748529",
+    "format": "UPC-A",
+    "title": "Immortals of Aveum",
+    "edition": "Standard",
+    "region": "NA",
+    "platform": "XS",
+    "ms_product_id": "9NSD4HTWM8HT",
+    "release_year": 2023,
+    "d2d_status": "YES"
+  },
+  {
     "barcode": "883929552306",
     "format": "UPC-A",
     "title": "Injustice 2 (X1)",
     "edition": "",
     "region": "",
+    "platform": "X1",
+    "ms_product_id": "BPKVH4C4XV4N",
+    "release_year": 2017,
+    "d2d_status": "YES"
+  },
+  {
+    "barcode": "883929633111",
+    "format": "UPC-A",
+    "title": "Injustice 2 (X1)",
+    "edition": "Legendary Edition",
+    "region": "LATAM",
+    "platform": "X1",
+    "ms_product_id": "BPKVH4C4XV4N",
+    "release_year": 2017,
+    "d2d_status": "YES"
+  },
+  {
+    "barcode": "883929632930",
+    "format": "UPC-A",
+    "title": "Injustice 2 (X1)",
+    "edition": "Legendary Edition",
+    "region": "NA",
     "platform": "X1",
     "ms_product_id": "BPKVH4C4XV4N",
     "release_year": 2017,
@@ -803,6 +2387,17 @@
     "d2d_status": "YES"
   },
   {
+    "barcode": "859529007584",
+    "format": "UPC-A",
+    "title": "Insurgency: Sandstorm",
+    "edition": "Standard",
+    "region": "NA",
+    "platform": "X1_XS",
+    "ms_product_id": "C46KTZB9HK8B",
+    "release_year": 2021,
+    "d2d_status": "YES"
+  },
+  {
     "barcode": "014633738575",
     "format": "UPC-A",
     "title": "It Takes Two",
@@ -814,7 +2409,62 @@
     "d2d_status": "YES"
   },
   {
+    "barcode": "722674240345",
+    "format": "UPC-A",
+    "title": "JoJo's Bizarre Adventure: All-Star Battle R",
+    "edition": "Standard",
+    "region": "NA",
+    "platform": "X1_XS",
+    "ms_product_id": "9P4811KBD5R9",
+    "release_year": 2022,
+    "d2d_status": "NO"
+  },
+  {
+    "barcode": "722674240604",
+    "format": "UPC-A",
+    "title": "Jujutsu Kaisen Cursed Clash",
+    "edition": "Standard",
+    "region": "NA",
+    "platform": "XS",
+    "ms_product_id": "9N1T03Q2J6NH",
+    "release_year": 2024,
+    "d2d_status": "UNKNOWN"
+  },
+  {
+    "barcode": "819338020792",
+    "format": "UPC-A",
+    "title": "Jumanji: The Video Game",
+    "edition": "Standard",
+    "region": "NA",
+    "platform": "X1",
+    "ms_product_id": "BVG8N7M5NZHD",
+    "release_year": 2019,
+    "d2d_status": "YES"
+  },
+  {
+    "barcode": "008888538240",
+    "format": "UPC-A",
+    "title": "Just Dance 2014 (X1)",
+    "edition": "Standard",
+    "region": "LATAM",
+    "platform": "X1",
+    "ms_product_id": "C42WNXBH6SRH",
+    "release_year": 2013,
+    "d2d_status": "YES"
+  },
+  {
     "barcode": "887256023218",
+    "format": "UPC-A",
+    "title": "Just Dance 2017 (X1)",
+    "edition": "Gold Edition",
+    "region": "NA",
+    "platform": "X1",
+    "ms_product_id": "C37P6X5TMQRV",
+    "release_year": 2016,
+    "d2d_status": "YES"
+  },
+  {
+    "barcode": "887256023607",
     "format": "UPC-A",
     "title": "Just Dance 2017 (X1)",
     "edition": "Gold Edition",
@@ -833,6 +2483,160 @@
     "platform": "X1",
     "ms_product_id": "C37P6X5TMQRV",
     "release_year": 2016,
+    "d2d_status": "YES"
+  },
+  {
+    "barcode": "887256028664",
+    "format": "UPC-A",
+    "title": "Just Dance 2018 (X1)",
+    "edition": "Standard",
+    "region": "NA",
+    "platform": "X1",
+    "ms_product_id": "BTTV55C2V96T",
+    "release_year": 2017,
+    "d2d_status": "YES"
+  },
+  {
+    "barcode": "887256036256",
+    "format": "UPC-A",
+    "title": "Just Dance 2019 (X1)",
+    "edition": "Standard",
+    "region": "NA",
+    "platform": "X1",
+    "ms_product_id": "BNGLPXGWK6CC",
+    "release_year": 2018,
+    "d2d_status": "YES"
+  },
+  {
+    "barcode": "887256110284",
+    "format": "UPC-A",
+    "title": "Just Dance 2021 (X1)",
+    "edition": "Standard",
+    "region": "LATAM",
+    "platform": "X1",
+    "ms_product_id": "9NQ72426TQD1",
+    "release_year": 2020,
+    "d2d_status": "YES"
+  },
+  {
+    "barcode": "887256110338",
+    "format": "UPC-A",
+    "title": "Just Dance 2021 (X1)",
+    "edition": "Standard",
+    "region": "NA",
+    "platform": "X1",
+    "ms_product_id": "9NQ72426TQD1",
+    "release_year": 2020,
+    "d2d_status": "YES"
+  },
+  {
+    "barcode": "887256111878",
+    "format": "UPC-A",
+    "title": "Just Dance 2022",
+    "edition": "Standard",
+    "region": "NA",
+    "platform": "X1",
+    "ms_product_id": "9N04KQK2LBZL",
+    "release_year": 2021,
+    "d2d_status": "YES"
+  },
+  {
+    "barcode": "722674222068",
+    "format": "UPC-A",
+    "title": "Katamari Damacy REROLL (X1)",
+    "edition": "Standard",
+    "region": "NA",
+    "platform": "X1",
+    "ms_product_id": "9PFWPNP19F1B",
+    "release_year": 2020,
+    "d2d_status": "YES"
+  },
+  {
+    "barcode": "816819019191",
+    "format": "UPC-A",
+    "title": "King's Bounty II",
+    "edition": "Standard",
+    "region": "NA",
+    "platform": "X1",
+    "ms_product_id": "9NX9732PK1R7",
+    "release_year": 2021,
+    "d2d_status": "YES"
+  },
+  {
+    "barcode": "819338022314",
+    "format": "UPC-A",
+    "title": "L.O.L. Surprise! B.B.s BORN TO TRAVEL",
+    "edition": "Standard",
+    "region": "NA",
+    "platform": "X1",
+    "ms_product_id": "9MTJNJ7PW8L0",
+    "release_year": 2022,
+    "d2d_status": "YES"
+  },
+  {
+    "barcode": "710425691225",
+    "format": "UPC-A",
+    "title": "LEGO 2K Drive",
+    "edition": "Standard",
+    "region": "LATAM",
+    "platform": "XS",
+    "ms_product_id": "9PDC2J734M08",
+    "release_year": 2023,
+    "d2d_status": "YES"
+  },
+  {
+    "barcode": "710425691362",
+    "format": "UPC-A",
+    "title": "LEGO 2K Drive",
+    "edition": "Standard",
+    "region": "NA",
+    "platform": "X1",
+    "ms_product_id": "9PDC2J734M08",
+    "release_year": 2023,
+    "d2d_status": "YES"
+  },
+  {
+    "barcode": "883929427291",
+    "format": "UPC-A",
+    "title": "LEGO Batman 3: Beyond Gotham (X1)",
+    "edition": "Standard",
+    "region": "NA",
+    "platform": "X1",
+    "ms_product_id": "C0GMW8QH429T",
+    "release_year": 2014,
+    "d2d_status": "YES"
+  },
+  {
+    "barcode": "883929632985",
+    "format": "UPC-A",
+    "title": "LEGO DC Super-Villains",
+    "edition": "Standard",
+    "region": "NA",
+    "platform": "X1",
+    "ms_product_id": "BQXVSGCX6K8W",
+    "release_year": 2018,
+    "d2d_status": "YES"
+  },
+  {
+    "barcode": "883929646746",
+    "format": "UPC-A",
+    "title": "LEGO Harry Potter Collection (X1)",
+    "edition": "Standard",
+    "region": "LATAM",
+    "platform": "X1",
+    "ms_product_id": "C3QJ2Z8Q7HFR",
+    "release_year": 2018,
+    "d2d_status": "YES"
+  },
+  {
+    "barcode": "883929597796",
+    "format": "UPC-A",
+    "title": "LEGO Marvel Super Heroes 2",
+    "edition": "Standard",
+    "region": "NA",
+    "platform": "X1",
+    "ms_product_id": "C0G91V37489H",
+    "release_year": 2017,
     "d2d_status": "YES"
   },
   {
@@ -858,6 +2662,39 @@
     "d2d_status": "YES"
   },
   {
+    "barcode": "883929681624",
+    "format": "UPC-A",
+    "title": "LEGO Star Wars: The Skywalker Saga",
+    "edition": "Standard",
+    "region": "LATAM",
+    "platform": "X1",
+    "ms_product_id": "BRMKDCZT0C4L",
+    "release_year": 2022,
+    "d2d_status": "YES"
+  },
+  {
+    "barcode": "883929633005",
+    "format": "UPC-A",
+    "title": "LEGO The Incredibles",
+    "edition": "Standard",
+    "region": "NA",
+    "platform": "X1",
+    "ms_product_id": "BZP3R43F8DNH",
+    "release_year": 2018,
+    "d2d_status": "YES"
+  },
+  {
+    "barcode": "883929561810",
+    "format": "UPC-A",
+    "title": "LEGO Worlds",
+    "edition": "Standard",
+    "region": "NA",
+    "platform": "X1",
+    "ms_product_id": "BWPV4QXW8W2C",
+    "release_year": 2017,
+    "d2d_status": "YES"
+  },
+  {
     "barcode": "814290013264",
     "format": "UPC-A",
     "title": "Lichdom: Battlemage",
@@ -866,6 +2703,127 @@
     "platform": "X1",
     "ms_product_id": "BVJK7V1BDQRF",
     "release_year": 2016,
+    "d2d_status": "YES"
+  },
+  {
+    "barcode": "812303019852",
+    "format": "UPC-A",
+    "title": "Lies of P",
+    "edition": "Standard",
+    "region": "NA",
+    "platform": "XS",
+    "ms_product_id": "9PCM4CMTPPGC",
+    "release_year": 2023,
+    "d2d_status": "YES"
+  },
+  {
+    "barcode": "662248927930",
+    "format": "UPC-A",
+    "title": "Life is Strange: Double Exposure",
+    "edition": "Standard",
+    "region": "LATAM",
+    "platform": "XS",
+    "ms_product_id": "9NPZHQH1TT23",
+    "release_year": 2024,
+    "d2d_status": "NO"
+  },
+  {
+    "barcode": "662248927916",
+    "format": "UPC-A",
+    "title": "Life is Strange: Double Exposure",
+    "edition": "Standard",
+    "region": "NA",
+    "platform": "XS",
+    "ms_product_id": "9NPZHQH1TT23",
+    "release_year": 2024,
+    "d2d_status": "NO"
+  },
+  {
+    "barcode": "010086642209",
+    "format": "UPC-A",
+    "title": "Like a Dragon: Ishin!",
+    "edition": "Standard",
+    "region": "NA",
+    "platform": "X1_XS",
+    "ms_product_id": "9N4BH9FLLMWD",
+    "release_year": 2023,
+    "d2d_status": "YES"
+  },
+  {
+    "barcode": "722674550871",
+    "format": "UPC-A",
+    "title": "Little Nightmares III",
+    "edition": "Deluxe Edition",
+    "region": "NA",
+    "platform": "XS",
+    "ms_product_id": "9PMWB693ZK7X",
+    "release_year": 2025,
+    "d2d_status": "YES"
+  },
+  {
+    "barcode": "722674240277",
+    "format": "UPC-A",
+    "title": "Little Nightmares III",
+    "edition": "Standard",
+    "region": "NA",
+    "platform": "XS",
+    "ms_product_id": "9PMWB693ZK7X",
+    "release_year": 2025,
+    "d2d_status": "YES"
+  },
+  {
+    "barcode": "014633733822",
+    "format": "UPC-A",
+    "title": "Madden NFL 17 (X1)",
+    "edition": "Standard",
+    "region": "NA",
+    "platform": "X1",
+    "ms_product_id": "C2KV821GS8X5",
+    "release_year": 2016,
+    "d2d_status": "YES"
+  },
+  {
+    "barcode": "014633739626",
+    "format": "UPC-A",
+    "title": "Madden NFL 19",
+    "edition": "Standard",
+    "region": "LATAM",
+    "platform": "X1",
+    "ms_product_id": "BVF5ZGD9NM52",
+    "release_year": 2018,
+    "d2d_status": "YES"
+  },
+  {
+    "barcode": "014633379822",
+    "format": "UPC-A",
+    "title": "Madden NFL 21 Xbox One",
+    "edition": "Standard",
+    "region": "LATAM",
+    "platform": "X1",
+    "ms_product_id": "9PBLVTGXLV7D",
+    "release_year": 2020,
+    "d2d_status": "YES"
+  },
+  {
+    "barcode": "014633379815",
+    "format": "UPC-A",
+    "title": "Madden NFL 21 Xbox One",
+    "edition": "Standard",
+    "region": "NA",
+    "platform": "X1",
+    "ms_product_id": "9PBLVTGXLV7D",
+    "release_year": 2020,
+    "d2d_status": "YES"
+  },
+  {
+    "barcode": "014633742671",
+    "format": "UPC-A",
+    "title": "Madden NFL 22 (SX)",
+    "edition": "Standard",
+    "region": "LATAM",
+    "platform": "XS",
+    "ms_product_id": "9NVHLDZNKH94",
+    "release_year": 2021,
     "d2d_status": "YES"
   },
   {
@@ -891,6 +2849,127 @@
     "d2d_status": "YES"
   },
   {
+    "barcode": "014633379426",
+    "format": "UPC-A",
+    "title": "Madden NFL 23",
+    "edition": "Standard",
+    "region": "NA",
+    "platform": "XS",
+    "ms_product_id": "9NCVCK2V0KJB",
+    "release_year": 2022,
+    "d2d_status": "YES"
+  },
+  {
+    "barcode": "014633379457",
+    "format": "UPC-A",
+    "title": "Madden NFL 23",
+    "edition": "Standard",
+    "region": "NA",
+    "platform": "X1",
+    "ms_product_id": "9NCVCK2V0KJB",
+    "release_year": 2022,
+    "d2d_status": "YES"
+  },
+  {
+    "barcode": "014633749922",
+    "format": "UPC-A",
+    "title": "Madden NFL 25 (SX)",
+    "edition": "Standard",
+    "region": "NA",
+    "platform": "XS",
+    "ms_product_id": "9N0FWWQ94X62",
+    "release_year": 2024,
+    "d2d_status": "YES"
+  },
+  {
+    "barcode": "710425597046",
+    "format": "UPC-A",
+    "title": "Mafia: Definitive Edition (X1)",
+    "edition": "Standard",
+    "region": "NA",
+    "platform": "X1",
+    "ms_product_id": "9NZC09NNR93L",
+    "release_year": 2020,
+    "d2d_status": "YES"
+  },
+  {
+    "barcode": "710425693359",
+    "format": "UPC-A",
+    "title": "Mafia: The Old Country",
+    "edition": "Standard",
+    "region": "NA",
+    "platform": "XS",
+    "ms_product_id": "9P834N9S4LL0",
+    "release_year": 2025,
+    "d2d_status": "YES"
+  },
+  {
+    "barcode": "816819018453",
+    "format": "UPC-A",
+    "title": "Maneater",
+    "edition": "Standard",
+    "region": "NA",
+    "platform": "XS",
+    "ms_product_id": "9P5B81KVDGP1",
+    "release_year": 2020,
+    "d2d_status": "YES"
+  },
+  {
+    "barcode": "662248922959",
+    "format": "UPC-A",
+    "title": "Marvel's Avengers",
+    "edition": "Deluxe Edition",
+    "region": "LATAM",
+    "platform": "X1",
+    "ms_product_id": "BRX6HS1G5CDK",
+    "release_year": 2020,
+    "d2d_status": "NO"
+  },
+  {
+    "barcode": "662248922904",
+    "format": "UPC-A",
+    "title": "Marvel's Avengers",
+    "edition": "Standard",
+    "region": "LATAM",
+    "platform": "X1",
+    "ms_product_id": "BRX6HS1G5CDK",
+    "release_year": 2020,
+    "d2d_status": "NO"
+  },
+  {
+    "barcode": "662248925554",
+    "format": "UPC-A",
+    "title": "Marvel's Guardians of the Galaxy",
+    "edition": "Standard",
+    "region": "LATAM",
+    "platform": "XS",
+    "ms_product_id": "9P2GTDK0THPQ",
+    "release_year": 2021,
+    "d2d_status": "NO"
+  },
+  {
+    "barcode": "710425598432",
+    "format": "UPC-A",
+    "title": "Marvel's Midnight Suns (SX)",
+    "edition": "Standard",
+    "region": "NA",
+    "platform": "X1",
+    "ms_product_id": "9PFB5GX9FXP5",
+    "release_year": 2022,
+    "d2d_status": "YES"
+  },
+  {
+    "barcode": "014633371468",
+    "format": "UPC-A",
+    "title": "Mass Effect: Andromeda",
+    "edition": "Standard",
+    "region": "LATAM",
+    "platform": "X1",
+    "ms_product_id": "BZPR04V49BMH",
+    "release_year": 2017,
+    "d2d_status": "YES"
+  },
+  {
     "barcode": "014633734096",
     "format": "UPC-A",
     "title": "Mass Effect: Andromeda",
@@ -913,6 +2992,94 @@
     "d2d_status": "YES"
   },
   {
+    "barcode": "810086921935",
+    "format": "UPC-A",
+    "title": "Mato Anomalies",
+    "edition": "Standard",
+    "region": "NA",
+    "platform": "XS",
+    "ms_product_id": "9NW2PXCRC7D9",
+    "release_year": 2023,
+    "d2d_status": "YES"
+  },
+  {
+    "barcode": "013388550401",
+    "format": "UPC-A",
+    "title": "Mega Man 11",
+    "edition": "Standard",
+    "region": "NA",
+    "platform": "X1",
+    "ms_product_id": "BQPG2509CVJP",
+    "release_year": 2018,
+    "d2d_status": "YES"
+  },
+  {
+    "barcode": "013388550234",
+    "format": "UPC-A",
+    "title": "Mega Man Legacy Collection 2",
+    "edition": "Standard",
+    "region": "NA",
+    "platform": "X1",
+    "ms_product_id": "C4VFVZGF3480",
+    "release_year": 2017,
+    "d2d_status": "YES"
+  },
+  {
+    "barcode": "013388550517",
+    "format": "UPC-A",
+    "title": "Mega Man Zero/ZX Legacy Collection",
+    "edition": "Standard",
+    "region": "NA",
+    "platform": "X1",
+    "ms_product_id": "C46K1SM5WKKL",
+    "release_year": 2020,
+    "d2d_status": "YES"
+  },
+  {
+    "barcode": "083717302650",
+    "format": "UPC-A",
+    "title": "Metal Gear Solid Δ: Snake Eater",
+    "edition": "Tactical Edition",
+    "region": "NA",
+    "platform": "XS",
+    "ms_product_id": "9PJLN214RTKQ",
+    "release_year": 2025,
+    "d2d_status": "YES"
+  },
+  {
+    "barcode": "083717302728",
+    "format": "UPC-A",
+    "title": "METAL GEAR SOLID: MASTER COLLECTION Vol.2",
+    "edition": "Standard",
+    "region": "NA",
+    "platform": "XS",
+    "ms_product_id": "9PDMVGH0VGXD",
+    "release_year": 2026,
+    "d2d_status": "YES"
+  },
+  {
+    "barcode": "083717302391",
+    "format": "UPC-A",
+    "title": "Metal Gear Survive",
+    "edition": "Standard",
+    "region": "NA",
+    "platform": "X1",
+    "ms_product_id": "BR6DLJ4RDR9Q",
+    "release_year": 2018,
+    "d2d_status": "YES"
+  },
+  {
+    "barcode": "730865900435",
+    "format": "UPC-A",
+    "title": "Metaphor: ReFantazio",
+    "edition": "Steelbook Edition",
+    "region": "NA",
+    "platform": "XS",
+    "ms_product_id": "9N5DV8310XP7",
+    "release_year": 2024,
+    "d2d_status": "YES"
+  },
+  {
     "barcode": "812872031316",
     "format": "UPC-A",
     "title": "Metro Exodus (X1)",
@@ -922,6 +3089,50 @@
     "ms_product_id": "C1TBTQBVJMFL",
     "release_year": 2019,
     "d2d_status": "PARTIAL"
+  },
+  {
+    "barcode": "816819013892",
+    "format": "UPC-A",
+    "title": "Micro Machines World Series",
+    "edition": "Standard",
+    "region": "NA",
+    "platform": "X1",
+    "ms_product_id": "BRT7HRWNDPF3",
+    "release_year": 2017,
+    "d2d_status": "YES"
+  },
+  {
+    "barcode": "883929477241",
+    "format": "UPC-A",
+    "title": "Middle-earth: Shadow of Mordor (X1)",
+    "edition": "Game of the Year Edition",
+    "region": "NA",
+    "platform": "X1",
+    "ms_product_id": "BRKP1FQGD5VN",
+    "release_year": 2014,
+    "d2d_status": "NO"
+  },
+  {
+    "barcode": "883929319572",
+    "format": "UPC-A",
+    "title": "Middle-earth: Shadow of Mordor (X1)",
+    "edition": "Standard",
+    "region": "NA",
+    "platform": "X1",
+    "ms_product_id": "BRKP1FQGD5VN",
+    "release_year": 2014,
+    "d2d_status": "NO"
+  },
+  {
+    "barcode": "883929654307",
+    "format": "UPC-A",
+    "title": "Middle-earth: Shadow of War",
+    "edition": "Definitive Edition",
+    "region": "NA",
+    "platform": "X1",
+    "ms_product_id": "9MW4TZ50746T",
+    "release_year": 2017,
+    "d2d_status": "YES"
   },
   {
     "barcode": "883929583775",
@@ -946,6 +3157,17 @@
     "d2d_status": "YES"
   },
   {
+    "barcode": "884095223069",
+    "format": "UPC-A",
+    "title": "MindsEye",
+    "edition": "Standard",
+    "region": "NA",
+    "platform": "XS",
+    "ms_product_id": "9PJ9WXK3V9FN",
+    "release_year": 2025,
+    "d2d_status": "YES"
+  },
+  {
     "barcode": "196388152230",
     "format": "UPC-A",
     "title": "Minecraft Legends",
@@ -954,6 +3176,127 @@
     "platform": "X1",
     "ms_product_id": "9NF0D13RPX5L",
     "release_year": 2023,
+    "d2d_status": "YES"
+  },
+  {
+    "barcode": "810110661264",
+    "format": "UPC-A",
+    "title": "Miraculous - Paris Under Siege",
+    "edition": "Standard",
+    "region": "NA",
+    "platform": "XS",
+    "ms_product_id": "9NSWRWW5S3ZG",
+    "release_year": 2024,
+    "d2d_status": "YES"
+  },
+  {
+    "barcode": "014633734690",
+    "format": "UPC-A",
+    "title": "Mirror's Edge: Catalyst",
+    "edition": "Standard",
+    "region": "LATAM",
+    "platform": "X1",
+    "ms_product_id": "C48LBRJJCP2L",
+    "release_year": 2016,
+    "d2d_status": "YES"
+  },
+  {
+    "barcode": "696055229352",
+    "format": "UPC-A",
+    "title": "MLB The Show 21",
+    "edition": "Standard",
+    "region": "NA",
+    "platform": "X1_XS",
+    "ms_product_id": "9NSDL005MBTG",
+    "release_year": 2021,
+    "d2d_status": "YES"
+  },
+  {
+    "barcode": "696055231249",
+    "format": "UPC-A",
+    "title": "MLB The Show 22",
+    "edition": "Standard",
+    "region": "LATAM",
+    "platform": "X1",
+    "ms_product_id": "9MXM0G8RP4H4",
+    "release_year": 2022,
+    "d2d_status": "YES"
+  },
+  {
+    "barcode": "696055231263",
+    "format": "UPC-A",
+    "title": "MLB The Show 22",
+    "edition": "Standard",
+    "region": "LATAM",
+    "platform": "XS",
+    "ms_product_id": "9MXM0G8RP4H4",
+    "release_year": 2022,
+    "d2d_status": "YES"
+  },
+  {
+    "barcode": "884095215422",
+    "format": "UPC-A",
+    "title": "MLB The Show 24",
+    "edition": "Standard",
+    "region": "NA",
+    "platform": "XS",
+    "ms_product_id": "9NKDP7GXQWFS",
+    "release_year": 2024,
+    "d2d_status": "YES"
+  },
+  {
+    "barcode": "816819017562",
+    "format": "UPC-A",
+    "title": "Monster Energy Supercross 4 - Xbox Series X|S",
+    "edition": "Standard",
+    "region": "NA",
+    "platform": "XS",
+    "ms_product_id": "9PHDWQ1SJ8HV",
+    "release_year": 2021,
+    "d2d_status": "YES"
+  },
+  {
+    "barcode": "013388939107",
+    "format": "UPC-A",
+    "title": "Monster Hunter Stories 3: Twisted Reflection",
+    "edition": "Standard",
+    "region": "NA",
+    "platform": "XS",
+    "ms_product_id": "9NT1VLG29DG8",
+    "release_year": 2026,
+    "d2d_status": "YES"
+  },
+  {
+    "barcode": "013388939077",
+    "format": "UPC-A",
+    "title": "Monster Hunter Wilds",
+    "edition": "Standard",
+    "region": "LATAM",
+    "platform": "XS",
+    "ms_product_id": "9NMT6XFN0LVD",
+    "release_year": 2025,
+    "d2d_status": "YES"
+  },
+  {
+    "barcode": "013388570249",
+    "format": "UPC-A",
+    "title": "Monster Hunter Wilds",
+    "edition": "Standard",
+    "region": "NA",
+    "platform": "XS",
+    "ms_product_id": "9NMT6XFN0LVD",
+    "release_year": 2025,
+    "d2d_status": "YES"
+  },
+  {
+    "barcode": "013388938049",
+    "format": "UPC-A",
+    "title": "MONSTER HUNTER: WORLD",
+    "edition": "Standard",
+    "region": "LATAM",
+    "platform": "X1",
+    "ms_product_id": "BNG91PT95LQN",
+    "release_year": 2018,
     "d2d_status": "YES"
   },
   {
@@ -979,6 +3322,39 @@
     "d2d_status": "YES"
   },
   {
+    "barcode": "811994022905",
+    "format": "UPC-A",
+    "title": "Monster Jam Steel Titans 2",
+    "edition": "Standard",
+    "region": "NA",
+    "platform": "X1",
+    "ms_product_id": "9PJSD2FFQV56",
+    "release_year": 2021,
+    "d2d_status": "YES"
+  },
+  {
+    "barcode": "883929808083",
+    "format": "UPC-A",
+    "title": "Mortal Kombat 1",
+    "edition": "Standard",
+    "region": "LATAM",
+    "platform": "XS",
+    "ms_product_id": "9N7271QN4SGB",
+    "release_year": 2023,
+    "d2d_status": "YES"
+  },
+  {
+    "barcode": "883929669547",
+    "format": "UPC-A",
+    "title": "Mortal Kombat 11",
+    "edition": "Standard",
+    "region": "LATAM",
+    "platform": "X1",
+    "ms_product_id": "BTC0L0BW6LWC",
+    "release_year": 2019,
+    "d2d_status": "YES"
+  },
+  {
     "barcode": "883929668977",
     "format": "UPC-A",
     "title": "Mortal Kombat 11",
@@ -998,6 +3374,402 @@
     "platform": "X1",
     "ms_product_id": "BTC0L0BW6LWC",
     "release_year": 2019,
+    "d2d_status": "YES"
+  },
+  {
+    "barcode": "883929426393",
+    "format": "UPC-A",
+    "title": "Mortal Kombat X",
+    "edition": "Standard",
+    "region": "NA",
+    "platform": "X1",
+    "ms_product_id": "C01Z9J8S9BJP",
+    "release_year": 2015,
+    "d2d_status": "PARTIAL"
+  },
+  {
+    "barcode": "848466000970",
+    "format": "UPC-A",
+    "title": "Moto Racer 4",
+    "edition": "Standard",
+    "region": "NA",
+    "platform": "X1",
+    "ms_product_id": "C5KFH4XKWVKN",
+    "release_year": 2017,
+    "d2d_status": "YES"
+  },
+  {
+    "barcode": "812303014215",
+    "format": "UPC-A",
+    "title": "Moving Out (X1)",
+    "edition": "Standard",
+    "region": "NA",
+    "platform": "X1",
+    "ms_product_id": "9NXPBSMHPLTV",
+    "release_year": 2020,
+    "d2d_status": "YES"
+  },
+  {
+    "barcode": "662248921211",
+    "format": "UPC-A",
+    "title": "MXGP PRO",
+    "edition": "Standard",
+    "region": "LATAM",
+    "platform": "X1",
+    "ms_product_id": "BPW6DQR9RPD9",
+    "release_year": 2018,
+    "d2d_status": "YES"
+  },
+  {
+    "barcode": "819338021539",
+    "format": "UPC-A",
+    "title": "My Friend Peppa Pig",
+    "edition": "Standard",
+    "region": "NA",
+    "platform": "X1",
+    "ms_product_id": "9NDJLXD2X2DM",
+    "release_year": 2021,
+    "d2d_status": "YES"
+  },
+  {
+    "barcode": "722674221818",
+    "format": "UPC-A",
+    "title": "MY HERO ONE'S JUSTICE 2",
+    "edition": "Standard",
+    "region": "NA",
+    "platform": "X1",
+    "ms_product_id": "9N87DV1CSMXK",
+    "release_year": 2020,
+    "d2d_status": "UNKNOWN"
+  },
+  {
+    "barcode": "722674221504",
+    "format": "UPC-A",
+    "title": "MY HERO ONE’S JUSTICE",
+    "edition": "Standard",
+    "region": "NA",
+    "platform": "X1",
+    "ms_product_id": "BVFF56S7PXFJ",
+    "release_year": 2018,
+    "d2d_status": "UNKNOWN"
+  },
+  {
+    "barcode": "722674220743",
+    "format": "UPC-A",
+    "title": "NARUTO TO BORUTO: SHINOBI STRIKER",
+    "edition": "Standard",
+    "region": "NA",
+    "platform": "X1",
+    "ms_product_id": "BRX56LQJMZ4G",
+    "release_year": 2018,
+    "d2d_status": "NO"
+  },
+  {
+    "barcode": "722674240161",
+    "format": "UPC-A",
+    "title": "NARUTO X BORUTO Ultimate Ninja STORM CONNECTIONS",
+    "edition": "Standard",
+    "region": "NA",
+    "platform": "XS",
+    "ms_product_id": "9NM8JFMGVCVB",
+    "release_year": 2023,
+    "d2d_status": "UNKNOWN"
+  },
+  {
+    "barcode": "867771000192",
+    "format": "UPC-A",
+    "title": "NASCAR Heat 5",
+    "edition": "Standard",
+    "region": "NA",
+    "platform": "X1",
+    "ms_product_id": "9NS4WDJ9DRNW",
+    "release_year": 2020,
+    "d2d_status": "YES"
+  },
+  {
+    "barcode": "710425494024",
+    "format": "UPC-A",
+    "title": "NBA 2K14 (X1)",
+    "edition": "Standard",
+    "region": "NA",
+    "platform": "X1",
+    "ms_product_id": "BXNVL0PQTBLQ",
+    "release_year": 2013,
+    "d2d_status": "NO"
+  },
+  {
+    "barcode": "710425497841",
+    "format": "UPC-A",
+    "title": "NBA 2K17 (X1)",
+    "edition": "Standard",
+    "region": "LATAM",
+    "platform": "X1",
+    "ms_product_id": "BQN8PLP45G06",
+    "release_year": 2016,
+    "d2d_status": "YES"
+  },
+  {
+    "barcode": "710425499906",
+    "format": "UPC-A",
+    "title": "NBA 2K18 (X1)",
+    "edition": "Standard",
+    "region": "LATAM",
+    "platform": "X1",
+    "ms_product_id": "BXL4538LK4DK",
+    "release_year": 2017,
+    "d2d_status": "YES"
+  },
+  {
+    "barcode": "710425499081",
+    "format": "UPC-A",
+    "title": "NBA 2K18 (X1)",
+    "edition": "Standard",
+    "region": "NA",
+    "platform": "X1",
+    "ms_product_id": "BXL4538LK4DK",
+    "release_year": 2017,
+    "d2d_status": "YES"
+  },
+  {
+    "barcode": "710425590566",
+    "format": "UPC-A",
+    "title": "NBA 2K19",
+    "edition": "Standard",
+    "region": "LATAM",
+    "platform": "X1",
+    "ms_product_id": "BNW34B7V705C",
+    "release_year": 2018,
+    "d2d_status": "YES"
+  },
+  {
+    "barcode": "710425590504",
+    "format": "UPC-A",
+    "title": "NBA 2K19",
+    "edition": "Standard",
+    "region": "NA",
+    "platform": "X1",
+    "ms_product_id": "BNW34B7V705C",
+    "release_year": 2018,
+    "d2d_status": "YES"
+  },
+  {
+    "barcode": "710425595264",
+    "format": "UPC-A",
+    "title": "NBA 2K20",
+    "edition": "Standard",
+    "region": "NA",
+    "platform": "X1",
+    "ms_product_id": "9P9KN2G4M2W0",
+    "release_year": 2019,
+    "d2d_status": "YES"
+  },
+  {
+    "barcode": "710425596919",
+    "format": "UPC-A",
+    "title": "NBA 2K21 (X1)",
+    "edition": "Standard",
+    "region": "LATAM",
+    "platform": "X1",
+    "ms_product_id": "9P0Q1F7P0KR1",
+    "release_year": 2020,
+    "d2d_status": "YES"
+  },
+  {
+    "barcode": "710425596858",
+    "format": "UPC-A",
+    "title": "NBA 2K21 (X1)",
+    "edition": "Standard",
+    "region": "NA",
+    "platform": "X1",
+    "ms_product_id": "9P0Q1F7P0KR1",
+    "release_year": 2020,
+    "d2d_status": "YES"
+  },
+  {
+    "barcode": "710425597145",
+    "format": "UPC-A",
+    "title": "NBA 2K21 (X1)",
+    "edition": "Standard",
+    "region": "NA",
+    "platform": "XS",
+    "ms_product_id": "9P0Q1F7P0KR1",
+    "release_year": 2020,
+    "d2d_status": "YES"
+  },
+  {
+    "barcode": "710425597626",
+    "format": "UPC-A",
+    "title": "NBA 2K22 (SX)",
+    "edition": "Standard",
+    "region": "LATAM",
+    "platform": "XS",
+    "ms_product_id": "9NFZJFLDW3VW",
+    "release_year": 2021,
+    "d2d_status": "YES"
+  },
+  {
+    "barcode": "710425597640",
+    "format": "UPC-A",
+    "title": "NBA 2K22 (SX)",
+    "edition": "Standard",
+    "region": "LATAM",
+    "platform": "X1",
+    "ms_product_id": "9NFZJFLDW3VW",
+    "release_year": 2021,
+    "d2d_status": "YES"
+  },
+  {
+    "barcode": "710425597527",
+    "format": "UPC-A",
+    "title": "NBA 2K22 (SX)",
+    "edition": "Standard",
+    "region": "NA",
+    "platform": "XS",
+    "ms_product_id": "9NFZJFLDW3VW",
+    "release_year": 2021,
+    "d2d_status": "YES"
+  },
+  {
+    "barcode": "710425599279",
+    "format": "UPC-A",
+    "title": "NBA 2K23 (SX)",
+    "edition": "Standard",
+    "region": "LATAM",
+    "platform": "XS",
+    "ms_product_id": "9PNFQ9QVN34W",
+    "release_year": 2022,
+    "d2d_status": "YES"
+  },
+  {
+    "barcode": "710425599293",
+    "format": "UPC-A",
+    "title": "NBA 2K23 (X1)",
+    "edition": "Standard",
+    "region": "LATAM",
+    "platform": "X1",
+    "ms_product_id": "9NP9T3ZWZT6P",
+    "release_year": 2022,
+    "d2d_status": "YES"
+  },
+  {
+    "barcode": "710425691690",
+    "format": "UPC-A",
+    "title": "NBA 2K24 (X1)",
+    "edition": "Standard",
+    "region": "LATAM",
+    "platform": "X1",
+    "ms_product_id": "9PDHMB2N0V34",
+    "release_year": 2023,
+    "d2d_status": "YES"
+  },
+  {
+    "barcode": "710425692499",
+    "format": "UPC-A",
+    "title": "NBA 2K25 (SX)",
+    "edition": "Standard",
+    "region": "NA",
+    "platform": "XS",
+    "ms_product_id": "9NKMMS11R27Q",
+    "release_year": 2024,
+    "d2d_status": "YES"
+  },
+  {
+    "barcode": "710425693632",
+    "format": "UPC-A",
+    "title": "NBA 2K26 (SX)",
+    "edition": "Standard",
+    "region": "NA",
+    "platform": "XS",
+    "ms_product_id": "9NFKCJNBR34N",
+    "release_year": 2025,
+    "d2d_status": "YES"
+  },
+  {
+    "barcode": "710425694851",
+    "format": "UPC-A",
+    "title": "NBA 2K27 (XBOX Series X|S)",
+    "edition": "Standard",
+    "region": "NA",
+    "platform": "XS",
+    "ms_product_id": "9N3D82TFF6C4",
+    "release_year": 2026,
+    "d2d_status": "YES"
+  },
+  {
+    "barcode": "014633371796",
+    "format": "UPC-A",
+    "title": "NBA LIVE 19: THE ONE EDITION",
+    "edition": "Standard",
+    "region": "NA",
+    "platform": "X1",
+    "ms_product_id": "BW07F4G0VBNH",
+    "release_year": 2018,
+    "d2d_status": "YES"
+  },
+  {
+    "barcode": "014633733853",
+    "format": "UPC-A",
+    "title": "Need for Speed",
+    "edition": "Standard",
+    "region": "NA",
+    "platform": "X1",
+    "ms_product_id": "BXWJNW4170RM",
+    "release_year": 2015,
+    "d2d_status": "YES"
+  },
+  {
+    "barcode": "014633743760",
+    "format": "UPC-A",
+    "title": "Need for Speed: Hot Pursuit Remastered",
+    "edition": "Standard",
+    "region": "LATAM",
+    "platform": "X1",
+    "ms_product_id": "9NMBJQ0265ZK",
+    "release_year": 2020,
+    "d2d_status": "YES"
+  },
+  {
+    "barcode": "014633370058",
+    "format": "UPC-A",
+    "title": "Need for Speed: Payback",
+    "edition": "Standard",
+    "region": "NA",
+    "platform": "X1",
+    "ms_product_id": "C355T88BBX1S",
+    "release_year": 2017,
+    "d2d_status": "YES"
+  },
+  {
+    "barcode": "014633744392",
+    "format": "UPC-A",
+    "title": "Need for Speed: Unbound",
+    "edition": "Standard",
+    "region": "NA",
+    "platform": "XS",
+    "ms_product_id": "9PP837L3Q75D",
+    "release_year": 2022,
+    "d2d_status": "YES"
+  },
+  {
+    "barcode": "856131008596",
+    "format": "UPC-A",
+    "title": "NERF Legends",
+    "edition": "Standard",
+    "region": "NA",
+    "platform": "X1_XS",
+    "ms_product_id": "9N9JHGX51DDH",
+    "release_year": 2021,
+    "d2d_status": "YES"
+  },
+  {
+    "barcode": "710425599903",
+    "format": "UPC-A",
+    "title": "New Tales from the Borderlands",
+    "edition": "Deluxe Edition",
+    "region": "NA",
+    "platform": "XS",
+    "ms_product_id": "9NTZV27BDFCP",
+    "release_year": 2022,
     "d2d_status": "YES"
   },
   {
@@ -1023,6 +3795,281 @@
     "d2d_status": "YES"
   },
   {
+    "barcode": "014633738506",
+    "format": "UPC-A",
+    "title": "NHL 20",
+    "edition": "Standard",
+    "region": "NA",
+    "platform": "X1",
+    "ms_product_id": "C2HHTCSZRK9G",
+    "release_year": 2019,
+    "d2d_status": "YES"
+  },
+  {
+    "barcode": "014633742589",
+    "format": "UPC-A",
+    "title": "NHL 22 (SX)",
+    "edition": "Standard",
+    "region": "NA",
+    "platform": "XS",
+    "ms_product_id": "9MT364N9QK38",
+    "release_year": 2021,
+    "d2d_status": "YES"
+  },
+  {
+    "barcode": "014633382136",
+    "format": "UPC-A",
+    "title": "NHL 24 (SX)",
+    "edition": "Standard",
+    "region": "NA",
+    "platform": "XS",
+    "ms_product_id": "9PCX1R3DMMWH",
+    "release_year": 2023,
+    "d2d_status": "YES"
+  },
+  {
+    "barcode": "856131008558",
+    "format": "UPC-A",
+    "title": "Nickelodeon All-Star Brawl",
+    "edition": "Standard",
+    "region": "NA",
+    "platform": "XS",
+    "ms_product_id": "9N75X3XT3T8Z",
+    "release_year": 2021,
+    "d2d_status": "YES"
+  },
+  {
+    "barcode": "810110660724",
+    "format": "UPC-A",
+    "title": "Nickelodeon All-Star Brawl 2",
+    "edition": "Standard",
+    "region": "NA",
+    "platform": "XS",
+    "ms_product_id": "9PN0LC4CNLPT",
+    "release_year": 2023,
+    "d2d_status": "YES"
+  },
+  {
+    "barcode": "812303014734",
+    "format": "UPC-A",
+    "title": "No Straight Roads",
+    "edition": "Standard",
+    "region": "NA",
+    "platform": "X1",
+    "ms_product_id": "9N0B5GPFS5R0",
+    "release_year": 2020,
+    "d2d_status": "YES"
+  },
+  {
+    "barcode": "722674240673",
+    "format": "UPC-A",
+    "title": "ONE PIECE ODYSSEY",
+    "edition": "Standard",
+    "region": "NA",
+    "platform": "XS",
+    "ms_product_id": "9PND6XZTCZWT",
+    "release_year": 2023,
+    "d2d_status": "NO"
+  },
+  {
+    "barcode": "013388939121",
+    "format": "UPC-A",
+    "title": "Onimusha: Way of the Sword",
+    "edition": "Standard",
+    "region": "LATAM",
+    "platform": "XS",
+    "ms_product_id": "9PJMHTRC9WKB",
+    "release_year": 2026,
+    "d2d_status": "YES"
+  },
+  {
+    "barcode": "013388570300",
+    "format": "UPC-A",
+    "title": "Onimusha: Way of the Sword",
+    "edition": "Steelbook Edition",
+    "region": "NA",
+    "platform": "XS",
+    "ms_product_id": "9PJMHTRC9WKB",
+    "release_year": 2026,
+    "d2d_status": "YES"
+  },
+  {
+    "barcode": "810161630684",
+    "format": "UPC-A",
+    "title": "Orcs Must Die! Deathtrap",
+    "edition": "Standard",
+    "region": "NA",
+    "platform": "XS",
+    "ms_product_id": "9P0302F6V9VT",
+    "release_year": 2025,
+    "d2d_status": "YES"
+  },
+  {
+    "barcode": "662248923147",
+    "format": "UPC-A",
+    "title": "OUTRIDERS",
+    "edition": "Day One Edition",
+    "region": "NA",
+    "platform": "X1",
+    "ms_product_id": "C083G6BGJ334",
+    "release_year": 2021,
+    "d2d_status": "NO"
+  },
+  {
+    "barcode": "812303015304",
+    "format": "UPC-A",
+    "title": "Overcooked! All You Can Eat",
+    "edition": "Standard",
+    "region": "NA",
+    "platform": "XS",
+    "ms_product_id": "9PP2NCZ72C79",
+    "release_year": 2020,
+    "d2d_status": "YES"
+  },
+  {
+    "barcode": "722674222105",
+    "format": "UPC-A",
+    "title": "PAC-MAN MUSEUM+",
+    "edition": "Standard",
+    "region": "NA",
+    "platform": "X1",
+    "ms_product_id": "9P6W2Q41BB8V",
+    "release_year": 2022,
+    "d2d_status": "NO"
+  },
+  {
+    "barcode": "722674550550",
+    "format": "UPC-A",
+    "title": "PAC-MAN WORLD 2 Re-PAC",
+    "edition": "Standard",
+    "region": "NA",
+    "platform": "XS",
+    "ms_product_id": "9MZ28FZZRFF2",
+    "release_year": 2025,
+    "d2d_status": "NO"
+  },
+  {
+    "barcode": "722674240352",
+    "format": "UPC-A",
+    "title": "PAC-MAN WORLD Re-PAC",
+    "edition": "Standard",
+    "region": "LATAM",
+    "platform": "XS",
+    "ms_product_id": "9P8XPNNN3VPL",
+    "release_year": 2022,
+    "d2d_status": "NO"
+  },
+  {
+    "barcode": "819338021447",
+    "format": "UPC-A",
+    "title": "PAW Patrol The Movie: Adventure City Calls",
+    "edition": "Standard",
+    "region": "NA",
+    "platform": "X1",
+    "ms_product_id": "9NVN8NSXDK41",
+    "release_year": 2021,
+    "d2d_status": "YES"
+  },
+  {
+    "barcode": "819338022277",
+    "format": "UPC-A",
+    "title": "PAW Patrol: Grand Prix",
+    "edition": "Standard",
+    "region": "NA",
+    "platform": "X1",
+    "ms_product_id": "9MWBT3HFCZ3Z",
+    "release_year": 2022,
+    "d2d_status": "YES"
+  },
+  {
+    "barcode": "819338020969",
+    "format": "UPC-A",
+    "title": "PAW Patrol: Mighty Pups Save Adventure Bay",
+    "edition": "Standard",
+    "region": "NA",
+    "platform": "X1",
+    "ms_product_id": "9N3TF03KNTBD",
+    "release_year": 2020,
+    "d2d_status": "YES"
+  },
+  {
+    "barcode": "819338020198",
+    "format": "UPC-A",
+    "title": "Paw Patrol: On a Roll",
+    "edition": "Standard",
+    "region": "NA",
+    "platform": "X1",
+    "ms_product_id": "BPG82PZ92FL0",
+    "release_year": 2018,
+    "d2d_status": "YES"
+  },
+  {
+    "barcode": "810086922406",
+    "format": "UPC-A",
+    "title": "PAYDAY 3",
+    "edition": "Standard",
+    "region": "NA",
+    "platform": "XS",
+    "ms_product_id": "9NPZVDCH73SX",
+    "release_year": 2023,
+    "d2d_status": "YES"
+  },
+  {
+    "barcode": "730865900275",
+    "format": "UPC-A",
+    "title": "Persona 5 Tactica",
+    "edition": "Standard",
+    "region": "NA",
+    "platform": "XS",
+    "ms_product_id": "9P07F616XR9R",
+    "release_year": 2023,
+    "d2d_status": "YES"
+  },
+  {
+    "barcode": "710425596735",
+    "format": "UPC-A",
+    "title": "PGA TOUR 2K21",
+    "edition": "Standard",
+    "region": "NA",
+    "platform": "X1",
+    "ms_product_id": "9PGJVFL1PMJT",
+    "release_year": 2020,
+    "d2d_status": "YES"
+  },
+  {
+    "barcode": "710425599682",
+    "format": "UPC-A",
+    "title": "PGA TOUR 2K23",
+    "edition": "Standard",
+    "region": "LATAM",
+    "platform": "X1",
+    "ms_product_id": "9NHH5FKNP2WR",
+    "release_year": 2022,
+    "d2d_status": "YES"
+  },
+  {
+    "barcode": "710425599705",
+    "format": "UPC-A",
+    "title": "PGA TOUR 2K23",
+    "edition": "Standard",
+    "region": "LATAM",
+    "platform": "XS",
+    "ms_product_id": "9NHH5FKNP2WR",
+    "release_year": 2022,
+    "d2d_status": "YES"
+  },
+  {
+    "barcode": "884095191573",
+    "format": "UPC-A",
+    "title": "PixARK",
+    "edition": "Standard",
+    "region": "LATAM",
+    "platform": "X1",
+    "ms_product_id": "9NZFHMFDH9SQ",
+    "release_year": 2018,
+    "d2d_status": "YES"
+  },
+  {
     "barcode": "014633730395",
     "format": "UPC-A",
     "title": "Plants vs. Zombies Garden Warfare",
@@ -1032,6 +4079,28 @@
     "ms_product_id": "BTJ0T8C04ZBV",
     "release_year": 2014,
     "d2d_status": "NO"
+  },
+  {
+    "barcode": "014633368864",
+    "format": "UPC-A",
+    "title": "Plants vs. Zombies Garden Warfare 2",
+    "edition": "Standard",
+    "region": "NA",
+    "platform": "X1",
+    "ms_product_id": "BNRH7BRC1D02",
+    "release_year": 2016,
+    "d2d_status": "YES"
+  },
+  {
+    "barcode": "887256115050",
+    "format": "UPC-A",
+    "title": "Prince of Persia The Lost Crown",
+    "edition": "Standard",
+    "region": "LATAM",
+    "platform": "XS",
+    "ms_product_id": "9NBV5QFW83WC",
+    "release_year": 2023,
+    "d2d_status": "YES"
   },
   {
     "barcode": "083717301981",
@@ -1056,6 +4125,61 @@
     "d2d_status": "YES"
   },
   {
+    "barcode": "083717302094",
+    "format": "UPC-A",
+    "title": "Pro Evolution Soccer 2016",
+    "edition": "Standard",
+    "region": "NA",
+    "platform": "X1",
+    "ms_product_id": "BXZC2SR732Q4",
+    "release_year": 2015,
+    "d2d_status": "YES"
+  },
+  {
+    "barcode": "853575005808",
+    "format": "UPC-A",
+    "title": "Professional Farmer 2017",
+    "edition": "Standard",
+    "region": "NA",
+    "platform": "X1",
+    "ms_product_id": "BW3P8NLFK6CV",
+    "release_year": 2016,
+    "d2d_status": "YES"
+  },
+  {
+    "barcode": "722674220125",
+    "format": "UPC-A",
+    "title": "Project Cars",
+    "edition": "Standard",
+    "region": "LATAM",
+    "platform": "X1",
+    "ms_product_id": "BTH1TVQQ39LR",
+    "release_year": 2015,
+    "d2d_status": "YES"
+  },
+  {
+    "barcode": "842648100212",
+    "format": "UPC-A",
+    "title": "Pure Farming 2018",
+    "edition": "Standard",
+    "region": "NA",
+    "platform": "X1",
+    "ms_product_id": "C1JFC3374WDT",
+    "release_year": 2018,
+    "d2d_status": "YES"
+  },
+  {
+    "barcode": "010086642032",
+    "format": "UPC-A",
+    "title": "Puyo Puyo Tetris 2",
+    "edition": "Standard",
+    "region": "NA",
+    "platform": "X1_XS",
+    "ms_product_id": "9NM636XHH7NJ",
+    "release_year": 2020,
+    "d2d_status": "NO"
+  },
+  {
     "barcode": "889842055566",
     "format": "UPC-A",
     "title": "Quantum Break",
@@ -1078,6 +4202,28 @@
     "d2d_status": "NO"
   },
   {
+    "barcode": "887256112967",
+    "format": "UPC-A",
+    "title": "Rabbids: Party of Legends",
+    "edition": "Standard",
+    "region": "NA",
+    "platform": "X1",
+    "ms_product_id": "9PLF73SS7M6J",
+    "release_year": 2022,
+    "d2d_status": "YES"
+  },
+  {
+    "barcode": "093155174085",
+    "format": "UPC-A",
+    "title": "RAGE 2 (X1)",
+    "edition": "Standard",
+    "region": "NA",
+    "platform": "X1",
+    "ms_product_id": "C2DCJ95ZXBMS",
+    "release_year": 2019,
+    "d2d_status": "YES"
+  },
+  {
     "barcode": "889842171501",
     "format": "UPC-A",
     "title": "Rare Replay",
@@ -1090,6 +4236,17 @@
   },
   {
     "barcode": "710425498916",
+    "format": "UPC-A",
+    "title": "Red Dead Redemption 2",
+    "edition": "Standard",
+    "region": "NA",
+    "platform": "X1",
+    "ms_product_id": "BPSWGQBW7R3G",
+    "release_year": 2018,
+    "d2d_status": "YES"
+  },
+  {
+    "barcode": "710425498930",
     "format": "UPC-A",
     "title": "Red Dead Redemption 2",
     "edition": "Standard",
@@ -1133,10 +4290,32 @@
     "d2d_status": "PARTIAL"
   },
   {
+    "barcode": "013388939022",
+    "format": "UPC-A",
+    "title": "Resident Evil 4 (X1)",
+    "edition": "Standard",
+    "region": "LATAM",
+    "platform": "XS",
+    "ms_product_id": "C1XHZ605DZPG",
+    "release_year": 2016,
+    "d2d_status": "YES"
+  },
+  {
     "barcode": "013388950058",
     "format": "UPC-A",
     "title": "Resident Evil 4 (X1)",
     "edition": "Series X",
+    "region": "NA",
+    "platform": "X1",
+    "ms_product_id": "C1XHZ605DZPG",
+    "release_year": 2016,
+    "d2d_status": "YES"
+  },
+  {
+    "barcode": "013388550203",
+    "format": "UPC-A",
+    "title": "Resident Evil 4 (X1)",
+    "edition": "Standard",
     "region": "NA",
     "platform": "X1",
     "ms_product_id": "C1XHZ605DZPG",
@@ -1151,6 +4330,28 @@
     "region": "NA",
     "platform": "X1",
     "ms_product_id": "C1XHZ605DZPG",
+    "release_year": 2016,
+    "d2d_status": "YES"
+  },
+  {
+    "barcode": "013388550197",
+    "format": "UPC-A",
+    "title": "Resident Evil 5 (X1)",
+    "edition": "Standard",
+    "region": "NA",
+    "platform": "X1",
+    "ms_product_id": "C08CV6MR919R",
+    "release_year": 2016,
+    "d2d_status": "YES"
+  },
+  {
+    "barcode": "013388550180",
+    "format": "UPC-A",
+    "title": "Resident Evil 6 (X1)",
+    "edition": "Standard",
+    "region": "NA",
+    "platform": "X1",
+    "ms_product_id": "BXCVNFBPZHXQ",
     "release_year": 2016,
     "d2d_status": "YES"
   },
@@ -1177,6 +4378,116 @@
     "d2d_status": "YES"
   },
   {
+    "barcode": "013388939091",
+    "format": "UPC-A",
+    "title": "Resident Evil: Requiem",
+    "edition": "Standard",
+    "region": "LATAM",
+    "platform": "XS",
+    "ms_product_id": "9NMFWR0NRLZS",
+    "release_year": 2026,
+    "d2d_status": "YES"
+  },
+  {
+    "barcode": "013388550319",
+    "format": "UPC-A",
+    "title": "Resident Evil: Revelations (X1)",
+    "edition": "Standard",
+    "region": "NA",
+    "platform": "X1",
+    "ms_product_id": "BZP6X6HKWG1G",
+    "release_year": 2017,
+    "d2d_status": "YES"
+  },
+  {
+    "barcode": "013388550111",
+    "format": "UPC-A",
+    "title": "Resident Evil: Revelations 2 (X1)",
+    "edition": "Standard",
+    "region": "NA",
+    "platform": "X1",
+    "ms_product_id": "C2BD1F6CB3L5",
+    "release_year": 2015,
+    "d2d_status": "YES"
+  },
+  {
+    "barcode": "013388939015",
+    "format": "UPC-A",
+    "title": "Resident Evil: Village",
+    "edition": "Gold Edition",
+    "region": "LATAM",
+    "platform": "XS",
+    "ms_product_id": "9MW7MFV29CMF",
+    "release_year": 2021,
+    "d2d_status": "YES"
+  },
+  {
+    "barcode": "013388939008",
+    "format": "UPC-A",
+    "title": "Resident Evil: Village",
+    "edition": "Standard",
+    "region": "LATAM",
+    "platform": "XS",
+    "ms_product_id": "9MW7MFV29CMF",
+    "release_year": 2021,
+    "d2d_status": "YES"
+  },
+  {
+    "barcode": "013388570171",
+    "format": "UPC-A",
+    "title": "Resident Evil: Village",
+    "edition": "Gold Edition",
+    "region": "NA",
+    "platform": "X1",
+    "ms_product_id": "9MW7MFV29CMF",
+    "release_year": 2021,
+    "d2d_status": "YES"
+  },
+  {
+    "barcode": "013388570010",
+    "format": "UPC-A",
+    "title": "Resident Evil: Village",
+    "edition": "Standard",
+    "region": "NA",
+    "platform": "X1",
+    "ms_product_id": "9MW7MFV29CMF",
+    "release_year": 2021,
+    "d2d_status": "YES"
+  },
+  {
+    "barcode": "810086924813",
+    "format": "UPC-A",
+    "title": "Resonance: A Plague Tale Legacy",
+    "edition": "Standard",
+    "region": "NA",
+    "platform": "XS",
+    "ms_product_id": "9PPBNCXP0096",
+    "release_year": 2026,
+    "d2d_status": "YES"
+  },
+  {
+    "barcode": "887256111304",
+    "format": "UPC-A",
+    "title": "Riders Republic",
+    "edition": "Standard",
+    "region": "LATAM",
+    "platform": "X1",
+    "ms_product_id": "9PGCV2NVXCHL",
+    "release_year": 2021,
+    "d2d_status": "YES"
+  },
+  {
+    "barcode": "887256111250",
+    "format": "UPC-A",
+    "title": "Riders Republic",
+    "edition": "Standard",
+    "region": "NA",
+    "platform": "X1",
+    "ms_product_id": "9PGCV2NVXCHL",
+    "release_year": 2021,
+    "d2d_status": "YES"
+  },
+  {
     "barcode": "708056059828",
     "format": "UPC-A",
     "title": "Rock Band 4",
@@ -1185,6 +4496,61 @@
     "platform": "X1",
     "ms_product_id": "BNG8P3Q7C78Z",
     "release_year": 2015,
+    "d2d_status": "YES"
+  },
+  {
+    "barcode": "883929624010",
+    "format": "UPC-A",
+    "title": "Rocket League",
+    "edition": "Collector's Edition",
+    "region": "LATAM",
+    "platform": "X1",
+    "ms_product_id": "C125W9BG2K0V",
+    "release_year": 2016,
+    "d2d_status": "YES"
+  },
+  {
+    "barcode": "814290014063",
+    "format": "UPC-A",
+    "title": "Rugby 18",
+    "edition": "Standard",
+    "region": "NA",
+    "platform": "X1",
+    "ms_product_id": "BZR1DDL02STZ",
+    "release_year": 2017,
+    "d2d_status": "YES"
+  },
+  {
+    "barcode": "722674240550",
+    "format": "UPC-A",
+    "title": "SAND LAND",
+    "edition": "Standard",
+    "region": "NA",
+    "platform": "XS",
+    "ms_product_id": "9PGCVR1C0MZH",
+    "release_year": 2024,
+    "d2d_status": "NO"
+  },
+  {
+    "barcode": "810086921904",
+    "format": "UPC-A",
+    "title": "Scars Above",
+    "edition": "Standard",
+    "region": "NA",
+    "platform": "X1_XS",
+    "ms_product_id": "9PCDJWCFC4X8",
+    "release_year": 2023,
+    "d2d_status": "YES"
+  },
+  {
+    "barcode": "883929653706",
+    "format": "UPC-A",
+    "title": "Scribblenauts Mega Pack",
+    "edition": "Standard",
+    "region": "NA",
+    "platform": "X1",
+    "ms_product_id": "BXJ5GK6MCMVJ",
+    "release_year": 2018,
     "d2d_status": "YES"
   },
   {
@@ -1221,11 +4587,209 @@
     "d2d_status": "YES"
   },
   {
+    "barcode": "814290018078",
+    "format": "UPC-A",
+    "title": "Session: Skate Sim",
+    "edition": "Standard",
+    "region": "NA",
+    "platform": "XS",
+    "ms_product_id": "9N67P5D62MWZ",
+    "release_year": 2020,
+    "d2d_status": "YES"
+  },
+  {
+    "barcode": "810086923403",
+    "format": "UPC-A",
+    "title": "Shadow of the Tomb Raider",
+    "edition": "Definitive Edition",
+    "region": "NA",
+    "platform": "X1",
+    "ms_product_id": "BRVK4W7RVCXR",
+    "release_year": 2018,
+    "d2d_status": "NO"
+  },
+  {
+    "barcode": "083717302704",
+    "format": "UPC-A",
+    "title": "SILENT HILL f",
+    "edition": "Standard",
+    "region": "NA",
+    "platform": "XS",
+    "ms_product_id": "9N5NFRQV2HQQ",
+    "release_year": 2025,
+    "d2d_status": "YES"
+  },
+  {
+    "barcode": "884095197216",
+    "format": "UPC-A",
+    "title": "Skater XL",
+    "edition": "Standard",
+    "region": "NA",
+    "platform": "X1",
+    "ms_product_id": "9PFM3WM299H6",
+    "release_year": 2020,
+    "d2d_status": "YES"
+  },
+  {
+    "barcode": "810110660403",
+    "format": "UPC-A",
+    "title": "Skull Island: Rise of Kong",
+    "edition": "Standard",
+    "region": "NA",
+    "platform": "XS",
+    "ms_product_id": "9N8NDGT7W3M5",
+    "release_year": 2023,
+    "d2d_status": "YES"
+  },
+  {
+    "barcode": "812303017179",
+    "format": "UPC-A",
+    "title": "Sniper Elite 5",
+    "edition": "Standard",
+    "region": "NA",
+    "platform": "XS",
+    "ms_product_id": "9PP8Q82H79LC",
+    "release_year": 2022,
+    "d2d_status": "YES"
+  },
+  {
+    "barcode": "810136672879",
+    "format": "UPC-A",
+    "title": "Sniper Elite: Resistance",
+    "edition": "Standard",
+    "region": "NA",
+    "platform": "XS",
+    "ms_product_id": "9MXRG5GCRPXZ",
+    "release_year": 2025,
+    "d2d_status": "YES"
+  },
+  {
+    "barcode": "816293015214",
+    "format": "UPC-A",
+    "title": "Sniper Ghost Warrior Contracts",
+    "edition": "Standard",
+    "region": "NA",
+    "platform": "X1",
+    "ms_product_id": "9PFBBLC9MBDF",
+    "release_year": 2019,
+    "d2d_status": "YES"
+  },
+  {
+    "barcode": "816293015276",
+    "format": "UPC-A",
+    "title": "Sniper Ghost Warrior Contracts 2",
+    "edition": "Standard",
+    "region": "NA",
+    "platform": "X1_XS",
+    "ms_product_id": "9NV8BWGH15GN",
+    "release_year": 2021,
+    "d2d_status": "YES"
+  },
+  {
+    "barcode": "010086642018",
+    "format": "UPC-A",
+    "title": "Sonic Colors: Ultimate",
+    "edition": "Launch Edition",
+    "region": "NA",
+    "platform": "XS",
+    "ms_product_id": "9P6QH9KLFHWF",
+    "release_year": 2021,
+    "d2d_status": "YES"
+  },
+  {
+    "barcode": "010086642155",
+    "format": "UPC-A",
+    "title": "Sonic Frontiers",
+    "edition": "Standard",
+    "region": "NA",
+    "platform": "X1_XS",
+    "ms_product_id": "9PG495V9BT52",
+    "release_year": 2022,
+    "d2d_status": "YES"
+  },
+  {
+    "barcode": "010086642308",
+    "format": "UPC-A",
+    "title": "Sonic Racing: CrossWorlds",
+    "edition": "Launch Edition",
+    "region": "NA",
+    "platform": "XS",
+    "ms_product_id": "9NJZSFP2ZNVK",
+    "release_year": 2025,
+    "d2d_status": "YES"
+  },
+  {
+    "barcode": "010086642223",
+    "format": "UPC-A",
+    "title": "SONIC SUPERSTARS",
+    "edition": "Standard",
+    "region": "NA",
+    "platform": "XS",
+    "ms_product_id": "9NL9H587WGMJ",
+    "release_year": 2023,
+    "d2d_status": "YES"
+  },
+  {
+    "barcode": "010086642254",
+    "format": "UPC-A",
+    "title": "SONIC X SHADOW GENERATIONS",
+    "edition": "Standard",
+    "region": "NA",
+    "platform": "XS",
+    "ms_product_id": "9MVLZDH2FH05",
+    "release_year": 2024,
+    "d2d_status": "PARTIAL"
+  },
+  {
+    "barcode": "730865900213",
+    "format": "UPC-A",
+    "title": "Soul Hackers 2",
+    "edition": "Standard",
+    "region": "NA",
+    "platform": "XS",
+    "ms_product_id": "9PBS5BHSPHFJ",
+    "release_year": 2022,
+    "d2d_status": "YES"
+  },
+  {
+    "barcode": "722674221498",
+    "format": "UPC-A",
+    "title": "SOULCALIBUR VI",
+    "edition": "Standard",
+    "region": "LATAM",
+    "platform": "X1",
+    "ms_product_id": "C3V22FQD8N84",
+    "release_year": 2018,
+    "d2d_status": "NO"
+  },
+  {
+    "barcode": "814290017880",
+    "format": "UPC-A",
+    "title": "Soulstice",
+    "edition": "Deluxe Edition",
+    "region": "NA",
+    "platform": "XS",
+    "ms_product_id": "9N9PLFH8SW3F",
+    "release_year": 2022,
+    "d2d_status": "YES"
+  },
+  {
     "barcode": "887256015800",
     "format": "UPC-A",
     "title": "South Park: The Fractured but Whole",
     "edition": "",
     "region": "",
+    "platform": "X1",
+    "ms_product_id": "C4VLMWJWM7BG",
+    "release_year": 2018,
+    "d2d_status": "YES"
+  },
+  {
+    "barcode": "887256023447",
+    "format": "UPC-A",
+    "title": "South Park: The Fractured but Whole",
+    "edition": "Steelbook Edition",
+    "region": "LATAM",
     "platform": "X1",
     "ms_product_id": "C4VLMWJWM7BG",
     "release_year": 2018,
@@ -1240,6 +4804,50 @@
     "platform": "X1",
     "ms_product_id": "C4VLMWJWM7BG",
     "release_year": 2018,
+    "d2d_status": "YES"
+  },
+  {
+    "barcode": "887256023461",
+    "format": "UPC-A",
+    "title": "South Park: The Fractured but Whole",
+    "edition": "Standard",
+    "region": "NA",
+    "platform": "X1",
+    "ms_product_id": "C4VLMWJWM7BG",
+    "release_year": 2018,
+    "d2d_status": "YES"
+  },
+  {
+    "barcode": "819335020382",
+    "format": "UPC-A",
+    "title": "Sparklite",
+    "edition": "Standard",
+    "region": "NA",
+    "platform": "X1",
+    "ms_product_id": "9N36DLDC7ZR4",
+    "release_year": 2019,
+    "d2d_status": "YES"
+  },
+  {
+    "barcode": "662248926728",
+    "format": "UPC-A",
+    "title": "STAR OCEAN THE DIVINE FORCE",
+    "edition": "Standard",
+    "region": "LATAM",
+    "platform": "XS",
+    "ms_product_id": "9NQS5Z93H18N",
+    "release_year": 2022,
+    "d2d_status": "NO"
+  },
+  {
+    "barcode": "014633741193",
+    "format": "UPC-A",
+    "title": "Star Wars - Jedi: Fallen Order",
+    "edition": "Standard",
+    "region": "LATAM",
+    "platform": "X1",
+    "ms_product_id": "C2CSDTSCBZ0C",
+    "release_year": 2019,
     "d2d_status": "YES"
   },
   {
@@ -1258,6 +4866,17 @@
     "format": "UPC-A",
     "title": "Star Wars - Jedi: Survivor",
     "edition": "Series X",
+    "region": "NA",
+    "platform": "XS",
+    "ms_product_id": "9PGC82V0DXFS",
+    "release_year": 2023,
+    "d2d_status": "YES"
+  },
+  {
+    "barcode": "014633379600",
+    "format": "UPC-A",
+    "title": "Star Wars - Jedi: Survivor",
+    "edition": "Standard",
     "region": "NA",
     "platform": "XS",
     "ms_product_id": "9PGC82V0DXFS",
@@ -1309,6 +4928,39 @@
     "d2d_status": "YES"
   },
   {
+    "barcode": "887256116118",
+    "format": "UPC-A",
+    "title": "Star Wars: Outlaws",
+    "edition": "Gold Edition",
+    "region": "NA",
+    "platform": "XS",
+    "ms_product_id": "9P87S3NP6SR2",
+    "release_year": 2024,
+    "d2d_status": "YES"
+  },
+  {
+    "barcode": "014633741681",
+    "format": "UPC-A",
+    "title": "Star Wars: Squadrons",
+    "edition": "Standard",
+    "region": "LATAM",
+    "platform": "X1",
+    "ms_product_id": "BV9CWVQWNS4P",
+    "release_year": 2020,
+    "d2d_status": "YES"
+  },
+  {
+    "barcode": "812872019116",
+    "format": "UPC-A",
+    "title": "Stardew Valley (X1)",
+    "edition": "Standard",
+    "region": "NA",
+    "platform": "X1",
+    "ms_product_id": "C3D891Z6TNQM",
+    "release_year": 2016,
+    "d2d_status": "YES"
+  },
+  {
     "barcode": "093155176119",
     "format": "UPC-A",
     "title": "Starfield",
@@ -1331,6 +4983,61 @@
     "d2d_status": "YES"
   },
   {
+    "barcode": "814290018108",
+    "format": "UPC-A",
+    "title": "Steelrising",
+    "edition": "Standard",
+    "region": "NA",
+    "platform": "XS",
+    "ms_product_id": "9MT4T5ZL8PVB",
+    "release_year": 2022,
+    "d2d_status": "YES"
+  },
+  {
+    "barcode": "013388550302",
+    "format": "UPC-A",
+    "title": "Street Fighter 30th Anniversary Collection",
+    "edition": "Standard",
+    "region": "NA",
+    "platform": "X1",
+    "ms_product_id": "C24T2MRDBB3W",
+    "release_year": 2018,
+    "d2d_status": "YES"
+  },
+  {
+    "barcode": "013388939046",
+    "format": "UPC-A",
+    "title": "Street Fighter 6",
+    "edition": "Standard",
+    "region": "NA",
+    "platform": "XS",
+    "ms_product_id": "9PG5W345JGJF",
+    "release_year": 2023,
+    "d2d_status": "YES"
+  },
+  {
+    "barcode": "856131008510",
+    "format": "UPC-A",
+    "title": "Street Outlaws 2: Winner Takes All",
+    "edition": "Standard",
+    "region": "NA",
+    "platform": "X1",
+    "ms_product_id": "9NBPZ48WH7F3",
+    "release_year": 2021,
+    "d2d_status": "YES"
+  },
+  {
+    "barcode": "814290015756",
+    "format": "UPC-A",
+    "title": "Street Power Soccer",
+    "edition": "Standard",
+    "region": "NA",
+    "platform": "X1",
+    "ms_product_id": "9N95J9GP26M1",
+    "release_year": 2020,
+    "d2d_status": "YES"
+  },
+  {
     "barcode": "885370848885",
     "format": "UPC-A",
     "title": "Sunset Overdrive (X1)",
@@ -1339,6 +5046,182 @@
     "platform": "X1",
     "ms_product_id": "BRZHFR5XBLQS",
     "release_year": 2014,
+    "d2d_status": "YES"
+  },
+  {
+    "barcode": "083717302414",
+    "format": "UPC-A",
+    "title": "SUPER BOMBERMAN R",
+    "edition": "Standard",
+    "region": "NA",
+    "platform": "X1",
+    "ms_product_id": "BVXMRFGQP17J",
+    "release_year": 2018,
+    "d2d_status": "YES"
+  },
+  {
+    "barcode": "889842216301",
+    "format": "UPC-A",
+    "title": "Super Lucky's Tale",
+    "edition": "Standard",
+    "region": "NA",
+    "platform": "X1",
+    "ms_product_id": "9PLMGFWCFZ9G",
+    "release_year": 2017,
+    "d2d_status": "YES"
+  },
+  {
+    "barcode": "010086640946",
+    "format": "UPC-A",
+    "title": "Super Monkey Ball: Banana Blitz HD",
+    "edition": "Standard",
+    "region": "NA",
+    "platform": "X1",
+    "ms_product_id": "9NRJ8NX3R1WG",
+    "release_year": 2019,
+    "d2d_status": "YES"
+  },
+  {
+    "barcode": "722674221290",
+    "format": "UPC-A",
+    "title": "SWORD ART ONLINE Alicization Lycoris",
+    "edition": "Standard",
+    "region": "NA",
+    "platform": "X1",
+    "ms_product_id": "BVXM5831ZRG6",
+    "release_year": 2020,
+    "d2d_status": "NO"
+  },
+  {
+    "barcode": "722674221023",
+    "format": "UPC-A",
+    "title": "SWORD ART ONLINE: FATAL BULLET",
+    "edition": "Standard",
+    "region": "NA",
+    "platform": "X1",
+    "ms_product_id": "BWH56DK175P1",
+    "release_year": 2018,
+    "d2d_status": "UNKNOWN"
+  },
+  {
+    "barcode": "887256028060",
+    "format": "UPC-A",
+    "title": "Syberia 3",
+    "edition": "Standard",
+    "region": "NA",
+    "platform": "X1",
+    "ms_product_id": "BNF1MDX12NG3",
+    "release_year": 2017,
+    "d2d_status": "YES"
+  },
+  {
+    "barcode": "722674221313",
+    "format": "UPC-A",
+    "title": "Tales of Arise (X1)",
+    "edition": "Standard",
+    "region": "NA",
+    "platform": "X1",
+    "ms_product_id": "BSJ53LGG6STB",
+    "release_year": 2021,
+    "d2d_status": "NO"
+  },
+  {
+    "barcode": "722674222143",
+    "format": "UPC-A",
+    "title": "Tales of Symphonia Remastered",
+    "edition": "Standard",
+    "region": "NA",
+    "platform": "XS",
+    "ms_product_id": "9PPRZRCCLJL6",
+    "release_year": 2023,
+    "d2d_status": "NO"
+  },
+  {
+    "barcode": "810105670639",
+    "format": "UPC-A",
+    "title": "Teenage Mutant Ninja Turtles: Shredder's Revenge",
+    "edition": "Standard",
+    "region": "NA",
+    "platform": "X1",
+    "ms_product_id": "9NS3673HVH41",
+    "release_year": 2022,
+    "d2d_status": "YES"
+  },
+  {
+    "barcode": "722674240307",
+    "format": "UPC-A",
+    "title": "TEKKEN 8",
+    "edition": "Standard",
+    "region": "NA",
+    "platform": "XS",
+    "ms_product_id": "9PPSM14VKCLW",
+    "release_year": 2024,
+    "d2d_status": "NO"
+  },
+  {
+    "barcode": "722674551359",
+    "format": "UPC-A",
+    "title": "The Blood of Dawnwalker",
+    "edition": "Standard",
+    "region": "NA",
+    "platform": "XS",
+    "ms_product_id": "9MVWT39J9R2C",
+    "release_year": 2026,
+    "d2d_status": "YES"
+  },
+  {
+    "barcode": "811949035264",
+    "format": "UPC-A",
+    "title": "The Callisto Protocol",
+    "edition": "Standard",
+    "region": "NA",
+    "platform": "XS",
+    "ms_product_id": "9MTC2CG0PGN7",
+    "release_year": 2022,
+    "d2d_status": "YES"
+  },
+  {
+    "barcode": "887256115555",
+    "format": "UPC-A",
+    "title": "The Crew Motorfest - Xbox Series X|S",
+    "edition": "Standard",
+    "region": "LATAM",
+    "platform": "X1_XS",
+    "ms_product_id": "9NTB0ZG811GR",
+    "release_year": 2023,
+    "d2d_status": "PARTIAL"
+  },
+  {
+    "barcode": "722674240130",
+    "format": "UPC-A",
+    "title": "The Dark Pictures Anthology: The Devil in Me",
+    "edition": "Standard",
+    "region": "LATAM",
+    "platform": "XS",
+    "ms_product_id": "9P7KK8SN99VB",
+    "release_year": 2022,
+    "d2d_status": "YES"
+  },
+  {
+    "barcode": "662248926261",
+    "format": "UPC-A",
+    "title": "The DioField Chronicle",
+    "edition": "Standard",
+    "region": "LATAM",
+    "platform": "XS",
+    "ms_product_id": "9P0R69JP728B",
+    "release_year": 2023,
+    "d2d_status": "NO"
+  },
+  {
+    "barcode": "093155171381",
+    "format": "UPC-A",
+    "title": "The Elder Scrolls Online",
+    "edition": "Gold Edition",
+    "region": "LATAM",
+    "platform": "X1",
+    "ms_product_id": "BPWXCL17ZZJG",
+    "release_year": 2015,
     "d2d_status": "YES"
   },
   {
@@ -1364,6 +5247,94 @@
     "d2d_status": "YES"
   },
   {
+    "barcode": "810810030704",
+    "format": "UPC-A",
+    "title": "The Falconeer",
+    "edition": "Day One Edition",
+    "region": "NA",
+    "platform": "XS",
+    "ms_product_id": "9N8J0T5HCDB9",
+    "release_year": 2020,
+    "d2d_status": "YES"
+  },
+  {
+    "barcode": "810086920204",
+    "format": "UPC-A",
+    "title": "THE KING OF FIGHTERS XV (SX)",
+    "edition": "Standard",
+    "region": "NA",
+    "platform": "XS",
+    "ms_product_id": "9N3B0KMTM52Q",
+    "release_year": 2022,
+    "d2d_status": "YES"
+  },
+  {
+    "barcode": "883929668380",
+    "format": "UPC-A",
+    "title": "The LEGO Movie 2 Videogame",
+    "edition": "Standard",
+    "region": "NA",
+    "platform": "X1",
+    "ms_product_id": "BRGVJJB8S6FV",
+    "release_year": 2019,
+    "d2d_status": "YES"
+  },
+  {
+    "barcode": "883929375318",
+    "format": "UPC-A",
+    "title": "The LEGO Movie Videogame (X1)",
+    "edition": "Standard",
+    "region": "NA",
+    "platform": "X1",
+    "ms_product_id": "C42GGWF64WH8",
+    "release_year": 2014,
+    "d2d_status": "YES"
+  },
+  {
+    "barcode": "883929597826",
+    "format": "UPC-A",
+    "title": "The LEGO NINJAGO Movie Video Game",
+    "edition": "Standard",
+    "region": "NA",
+    "platform": "X1",
+    "ms_product_id": "BQKKNPKX1C4P",
+    "release_year": 2017,
+    "d2d_status": "YES"
+  },
+  {
+    "barcode": "816819019610",
+    "format": "UPC-A",
+    "title": "The Medium",
+    "edition": "Standard",
+    "region": "NA",
+    "platform": "XS",
+    "ms_product_id": "9NFSR96G6K4N",
+    "release_year": 2021,
+    "d2d_status": "YES"
+  },
+  {
+    "barcode": "810110660489",
+    "format": "UPC-A",
+    "title": "The Walking Dead: Destinies",
+    "edition": "Standard",
+    "region": "NA",
+    "platform": "XS",
+    "ms_product_id": "9PN8FCQMDKLS",
+    "release_year": 2023,
+    "d2d_status": "YES"
+  },
+  {
+    "barcode": "894515001429",
+    "format": "UPC-A",
+    "title": "The Walking Dead: Season 2 (X1)",
+    "edition": "Standard",
+    "region": "NA",
+    "platform": "X1",
+    "ms_product_id": "C2DQXX0CB42F",
+    "release_year": 2014,
+    "d2d_status": "YES"
+  },
+  {
     "barcode": "883929556519",
     "format": "UPC-A",
     "title": "The Witcher 3: Wild Hunt",
@@ -1372,6 +5343,17 @@
     "platform": "X1",
     "ms_product_id": "BR765873CQJD",
     "release_year": 2015,
+    "d2d_status": "YES"
+  },
+  {
+    "barcode": "710425598159",
+    "format": "UPC-A",
+    "title": "Tiny Tina's Wonderlands for Xbox Series X|S",
+    "edition": "Standard",
+    "region": "LATAM",
+    "platform": "X1",
+    "ms_product_id": "9N13ML8VHW31",
+    "release_year": 2021,
     "d2d_status": "YES"
   },
   {
@@ -1397,6 +5379,72 @@
     "d2d_status": "YES"
   },
   {
+    "barcode": "014633368758",
+    "format": "UPC-A",
+    "title": "Titanfall 2",
+    "edition": "Standard",
+    "region": "NA",
+    "platform": "X1",
+    "ms_product_id": "C0X2HNVH08FB",
+    "release_year": 2016,
+    "d2d_status": "YES"
+  },
+  {
+    "barcode": "887256090623",
+    "format": "UPC-A",
+    "title": "Tom Clancy's Ghost Recon Breakpoint",
+    "edition": "Standard",
+    "region": "LATAM",
+    "platform": "X1",
+    "ms_product_id": "C3VVNLQQ54F8",
+    "release_year": 2019,
+    "d2d_status": "YES"
+  },
+  {
+    "barcode": "887256090562",
+    "format": "UPC-A",
+    "title": "Tom Clancy's Ghost Recon Breakpoint",
+    "edition": "Standard",
+    "region": "NA",
+    "platform": "X1",
+    "ms_product_id": "C3VVNLQQ54F8",
+    "release_year": 2019,
+    "d2d_status": "YES"
+  },
+  {
+    "barcode": "887256023348",
+    "format": "UPC-A",
+    "title": "Tom Clancy's Ghost Recon: Wildlands",
+    "edition": "Standard",
+    "region": "LATAM",
+    "platform": "X1",
+    "ms_product_id": "C2N9CS4FS1QR",
+    "release_year": 2017,
+    "d2d_status": "YES"
+  },
+  {
+    "barcode": "887256014704",
+    "format": "UPC-A",
+    "title": "Tom Clancy's Rainbow Six Siege",
+    "edition": "Standard",
+    "region": "LATAM",
+    "platform": "X1",
+    "ms_product_id": "C12T09DSVP8J",
+    "release_year": 2015,
+    "d2d_status": "YES"
+  },
+  {
+    "barcode": "887256014681",
+    "format": "UPC-A",
+    "title": "Tom Clancy's Rainbow Six Siege",
+    "edition": "Standard",
+    "region": "NA",
+    "platform": "X1",
+    "ms_product_id": "C12T09DSVP8J",
+    "release_year": 2015,
+    "d2d_status": "YES"
+  },
+  {
     "barcode": "887256301415",
     "format": "UPC-A",
     "title": "Tom Clancy's Rainbow Six Siege",
@@ -1419,6 +5467,39 @@
     "d2d_status": "YES"
   },
   {
+    "barcode": "887256106713",
+    "format": "UPC-A",
+    "title": "Tom Clancy’s Rainbow Six Extraction",
+    "edition": "Standard",
+    "region": "LATAM",
+    "platform": "X1_XS",
+    "ms_product_id": "BXRB4ZH2GJHK",
+    "release_year": 2022,
+    "d2d_status": "YES"
+  },
+  {
+    "barcode": "887256014537",
+    "format": "UPC-A",
+    "title": "Tom Clancy’s The Division",
+    "edition": "Standard",
+    "region": "LATAM",
+    "platform": "X1",
+    "ms_product_id": "BRGPD72KHM3Q",
+    "release_year": 2016,
+    "d2d_status": "YES"
+  },
+  {
+    "barcode": "887256014513",
+    "format": "UPC-A",
+    "title": "Tom Clancy’s The Division",
+    "edition": "Standard",
+    "region": "NA",
+    "platform": "X1",
+    "ms_product_id": "BRGPD72KHM3Q",
+    "release_year": 2016,
+    "d2d_status": "YES"
+  },
+  {
     "barcode": "887256301705",
     "format": "UPC-A",
     "title": "Tom Clancy’s The Division",
@@ -1427,6 +5508,17 @@
     "platform": "X1",
     "ms_product_id": "BRGPD72KHM3Q",
     "release_year": 2016,
+    "d2d_status": "YES"
+  },
+  {
+    "barcode": "887256036331",
+    "format": "UPC-A",
+    "title": "Tom Clancy’s The Division 2",
+    "edition": "Standard",
+    "region": "NA",
+    "platform": "X1",
+    "ms_product_id": "BVQ3V30ZXVT5",
+    "release_year": 2019,
     "d2d_status": "YES"
   },
   {
@@ -1441,6 +5533,226 @@
     "d2d_status": "YES"
   },
   {
+    "barcode": "810086923359",
+    "format": "UPC-A",
+    "title": "Tomb Raider: Definitive Edition",
+    "edition": "Standard",
+    "region": "NA",
+    "platform": "X1",
+    "ms_product_id": "BQXTS0SX4W0N",
+    "release_year": 2014,
+    "d2d_status": "NO"
+  },
+  {
+    "barcode": "047875884779",
+    "format": "UPC-A",
+    "title": "Tony Hawk's Pro Skater 1 + 2 (SX)",
+    "edition": "Standard",
+    "region": "NA",
+    "platform": "X1",
+    "ms_product_id": "9N8QTXQTCMHG",
+    "release_year": 2020,
+    "d2d_status": "NO"
+  },
+  {
+    "barcode": "196388567584",
+    "format": "UPC-A",
+    "title": "Tony Hawk's Pro Skater 3 + 4",
+    "edition": "Standard",
+    "region": "NA",
+    "platform": "XS",
+    "ms_product_id": "9N1WK33QNSRJ",
+    "release_year": 2025,
+    "d2d_status": "NO"
+  },
+  {
+    "barcode": "814290015015",
+    "format": "UPC-A",
+    "title": "Tour de France 2019",
+    "edition": "Standard",
+    "region": "NA",
+    "platform": "X1",
+    "ms_product_id": "BPGF7MXCWBM1",
+    "release_year": 2019,
+    "d2d_status": "YES"
+  },
+  {
+    "barcode": "887256015824",
+    "format": "UPC-A",
+    "title": "Trackmania Turbo",
+    "edition": "Standard",
+    "region": "NA",
+    "platform": "X1",
+    "ms_product_id": "C3SQQG5Q6Z64",
+    "release_year": 2016,
+    "d2d_status": "YES"
+  },
+  {
+    "barcode": "819338020990",
+    "format": "UPC-A",
+    "title": "TRANSFORMERS: BATTLEGROUNDS",
+    "edition": "Standard",
+    "region": "NA",
+    "platform": "X1",
+    "ms_product_id": "9PCQRLT7C2BH",
+    "release_year": 2020,
+    "d2d_status": "YES"
+  },
+  {
+    "barcode": "887256300234",
+    "format": "UPC-A",
+    "title": "Trials Fusion (X1)",
+    "edition": "Standard",
+    "region": "NA",
+    "platform": "X1",
+    "ms_product_id": "BVCRSR6XSDW5",
+    "release_year": 2014,
+    "d2d_status": "NO"
+  },
+  {
+    "barcode": "887256037109",
+    "format": "UPC-A",
+    "title": "Trials Rising",
+    "edition": "Gold Edition",
+    "region": "NA",
+    "platform": "X1",
+    "ms_product_id": "BP6V6QZBMFP0",
+    "release_year": 2019,
+    "d2d_status": "YES"
+  },
+  {
+    "barcode": "850011116715",
+    "format": "UPC-A",
+    "title": "Truck Driver - Gold Edition",
+    "edition": "Standard",
+    "region": "NA",
+    "platform": "XS",
+    "ms_product_id": "9P5BTTDG04V5",
+    "release_year": 2025,
+    "d2d_status": "YES"
+  },
+  {
+    "barcode": "850011116371",
+    "format": "UPC-A",
+    "title": "Truck Driver: The American Dream",
+    "edition": "Standard",
+    "region": "NA",
+    "platform": "XS",
+    "ms_product_id": "9N2FWZ1ZG9JS",
+    "release_year": 2023,
+    "d2d_status": "YES"
+  },
+  {
+    "barcode": "850011116746",
+    "format": "UPC-A",
+    "title": "Truck Driver: The Dutch Connection",
+    "edition": "Standard",
+    "region": "NA",
+    "platform": "XS",
+    "ms_product_id": "9N29Q5L857JV",
+    "release_year": 2025,
+    "d2d_status": "YES"
+  },
+  {
+    "barcode": "010086642148",
+    "format": "UPC-A",
+    "title": "Two Point Campus",
+    "edition": "Launch Edition",
+    "region": "NA",
+    "platform": "XS",
+    "ms_product_id": "9PCW1SMN9RGG",
+    "release_year": 2022,
+    "d2d_status": "YES"
+  },
+  {
+    "barcode": "812303016585",
+    "format": "UPC-A",
+    "title": "TY the Tasmanian Tiger HD",
+    "edition": "Standard",
+    "region": "NA",
+    "platform": "X1",
+    "ms_product_id": "9MZZ7L1TKGXP",
+    "release_year": 2020,
+    "d2d_status": "YES"
+  },
+  {
+    "barcode": "819338020730",
+    "format": "UPC-A",
+    "title": "UglyDolls: An Imperfect Adventure",
+    "edition": "Standard",
+    "region": "NA",
+    "platform": "X1",
+    "ms_product_id": "BQ5F0BTQHL9W",
+    "release_year": 2019,
+    "d2d_status": "YES"
+  },
+  {
+    "barcode": "884095213572",
+    "format": "UPC-A",
+    "title": "Under The Waves",
+    "edition": "Standard",
+    "region": "NA",
+    "platform": "X1",
+    "ms_product_id": "9NQ6CHXKNJ3K",
+    "release_year": 2023,
+    "d2d_status": "YES"
+  },
+  {
+    "barcode": "010086640847",
+    "format": "UPC-A",
+    "title": "Valkyria Chronicles 4",
+    "edition": "Standard",
+    "region": "NA",
+    "platform": "X1",
+    "ms_product_id": "C4RQNBKSLJG7",
+    "release_year": 2018,
+    "d2d_status": "YES"
+  },
+  {
+    "barcode": "814290015930",
+    "format": "UPC-A",
+    "title": "Vampire: The Masquerade - Swansong Xbox One",
+    "edition": "Standard",
+    "region": "NA",
+    "platform": "XS",
+    "ms_product_id": "9NBN2ZNTTGDV",
+    "release_year": 2022,
+    "d2d_status": "YES"
+  },
+  {
+    "barcode": "814290018863",
+    "format": "UPC-A",
+    "title": "War Hospital",
+    "edition": "Standard",
+    "region": "NA",
+    "platform": "XS",
+    "ms_product_id": "9P8GR4BMTV36",
+    "release_year": 2024,
+    "d2d_status": "YES"
+  },
+  {
+    "barcode": "040198002561",
+    "format": "UPC-A",
+    "title": "WARRIORS OROCHI 3 Ultimate",
+    "edition": "Ultimate Edition",
+    "region": "NA",
+    "platform": "X1",
+    "ms_product_id": "BNQT3LCMJTRS",
+    "release_year": 2014,
+    "d2d_status": "YES"
+  },
+  {
+    "barcode": "008888538042",
+    "format": "UPC-A",
+    "title": "Watch_Dogs (X1)",
+    "edition": "Standard",
+    "region": "NA",
+    "platform": "X1",
+    "ms_product_id": "C4DMGRPNSHXG",
+    "release_year": 2014,
+    "d2d_status": "PARTIAL"
+  },
+  {
     "barcode": "887256090722",
     "format": "UPC-A",
     "title": "Watch_Dogs: Legion",
@@ -1449,6 +5761,39 @@
     "platform": "X1",
     "ms_product_id": "C1WRX8ZD77M9",
     "release_year": 2020,
+    "d2d_status": "YES"
+  },
+  {
+    "barcode": "887256090760",
+    "format": "UPC-A",
+    "title": "Watch_Dogs: Legion",
+    "edition": "Standard",
+    "region": "NA",
+    "platform": "XS",
+    "ms_product_id": "C1WRX8ZD77M9",
+    "release_year": 2020,
+    "d2d_status": "YES"
+  },
+  {
+    "barcode": "850942007137",
+    "format": "UPC-A",
+    "title": "We Happy Few",
+    "edition": "Standard",
+    "region": "NA",
+    "platform": "X1",
+    "ms_product_id": "BPR2TBS2KMQJ",
+    "release_year": 2018,
+    "d2d_status": "YES"
+  },
+  {
+    "barcode": "014633382822",
+    "format": "UPC-A",
+    "title": "Wild Hearts",
+    "edition": "Standard",
+    "region": "NA",
+    "platform": "XS",
+    "ms_product_id": "9NTFPTBXDDT3",
+    "release_year": 2023,
     "d2d_status": "YES"
   },
   {
@@ -1483,5 +5828,203 @@
     "ms_product_id": "C421ZX7RCG0W",
     "release_year": 2019,
     "d2d_status": "YES"
+  },
+  {
+    "barcode": "093155174801",
+    "format": "UPC-A",
+    "title": "Wolfenstein: Youngblood (X1)",
+    "edition": "Deluxe Edition",
+    "region": "NA",
+    "platform": "X1",
+    "ms_product_id": "C421ZX7RCG0W",
+    "release_year": 2019,
+    "d2d_status": "YES"
+  },
+  {
+    "barcode": "662248921952",
+    "format": "UPC-A",
+    "title": "WORLD OF FINAL FANTASY MAXIMA",
+    "edition": "Standard",
+    "region": "NA",
+    "platform": "X1",
+    "ms_product_id": "C3D89V4NH8F2",
+    "release_year": 2018,
+    "d2d_status": "NO"
+  },
+  {
+    "barcode": "814290015077",
+    "format": "UPC-A",
+    "title": "WRC 8 FIA World Rally Championship Xbox One",
+    "edition": "Standard",
+    "region": "NA",
+    "platform": "X1",
+    "ms_product_id": "9N6N1X63M5SK",
+    "release_year": 2019,
+    "d2d_status": "YES"
+  },
+  {
+    "barcode": "710425597114",
+    "format": "UPC-A",
+    "title": "WWE 2K Battlegrounds",
+    "edition": "Standard",
+    "region": "LATAM",
+    "platform": "X1",
+    "ms_product_id": "9PLGHH2VNRLX",
+    "release_year": 2020,
+    "d2d_status": "YES"
+  },
+  {
+    "barcode": "710425595974",
+    "format": "UPC-A",
+    "title": "WWE 2K Battlegrounds",
+    "edition": "Standard",
+    "region": "NA",
+    "platform": "X1",
+    "ms_product_id": "9PLGHH2VNRLX",
+    "release_year": 2020,
+    "d2d_status": "YES"
+  },
+  {
+    "barcode": "710425496776",
+    "format": "UPC-A",
+    "title": "WWE 2K16 (X1)",
+    "edition": "Standard",
+    "region": "LATAM",
+    "platform": "X1",
+    "ms_product_id": "BW68XR7JQTPJ",
+    "release_year": 2015,
+    "d2d_status": "YES"
+  },
+  {
+    "barcode": "710425498022",
+    "format": "UPC-A",
+    "title": "WWE 2K17 (X1)",
+    "edition": "Standard",
+    "region": "NA",
+    "platform": "X1",
+    "ms_product_id": "BNNVJ9XXPXTS",
+    "release_year": 2016,
+    "d2d_status": "YES"
+  },
+  {
+    "barcode": "710425590061",
+    "format": "UPC-A",
+    "title": "WWE 2K18",
+    "edition": "Deluxe Edition",
+    "region": "LATAM",
+    "platform": "X1",
+    "ms_product_id": "BQ5BD1F5VZHB",
+    "release_year": 2017,
+    "d2d_status": "YES"
+  },
+  {
+    "barcode": "710425595462",
+    "format": "UPC-A",
+    "title": "WWE 2K20",
+    "edition": "Deluxe Edition",
+    "region": "NA",
+    "platform": "X1",
+    "ms_product_id": "9NQCSR9JRTZ6",
+    "release_year": 2019,
+    "d2d_status": "YES"
+  },
+  {
+    "barcode": "710425598944",
+    "format": "UPC-A",
+    "title": "WWE 2K22 (SX)",
+    "edition": "Deluxe Edition",
+    "region": "NA",
+    "platform": "XS",
+    "ms_product_id": "9MWTZFGTLRHZ",
+    "release_year": 2022,
+    "d2d_status": "YES"
+  },
+  {
+    "barcode": "710425598265",
+    "format": "UPC-A",
+    "title": "WWE 2K22 (SX)",
+    "edition": "Standard",
+    "region": "NA",
+    "platform": "X1",
+    "ms_product_id": "9MWTZFGTLRHZ",
+    "release_year": 2022,
+    "d2d_status": "YES"
+  },
+  {
+    "barcode": "710425598845",
+    "format": "UPC-A",
+    "title": "WWE 2K22 (SX)",
+    "edition": "Standard",
+    "region": "NA",
+    "platform": "XS",
+    "ms_product_id": "9MWTZFGTLRHZ",
+    "release_year": 2022,
+    "d2d_status": "YES"
+  },
+  {
+    "barcode": "710425690648",
+    "format": "UPC-A",
+    "title": "WWE 2K23 (SX)",
+    "edition": "Standard",
+    "region": "NA",
+    "platform": "XS",
+    "ms_product_id": "9NSQ3RDPZR9R",
+    "release_year": 2023,
+    "d2d_status": "YES"
+  },
+  {
+    "barcode": "710425690624",
+    "format": "UPC-A",
+    "title": "WWE 2K23 (X1)",
+    "edition": "Standard",
+    "region": "NA",
+    "platform": "X1",
+    "ms_product_id": "9NHN8TVNZ58V",
+    "release_year": 2023,
+    "d2d_status": "YES"
+  },
+  {
+    "barcode": "710425693847",
+    "format": "UPC-A",
+    "title": "WWE 2K26",
+    "edition": "Standard",
+    "region": "NA",
+    "platform": "XS",
+    "ms_product_id": "9PGRV33VMSL1",
+    "release_year": 2026,
+    "d2d_status": "YES"
+  },
+  {
+    "barcode": "710425497476",
+    "format": "UPC-A",
+    "title": "XCOM 2",
+    "edition": "Standard",
+    "region": "NA",
+    "platform": "X1",
+    "ms_product_id": "BQWGBMCKRMSQ",
+    "release_year": 2016,
+    "d2d_status": "YES"
+  },
+  {
+    "barcode": "885370661729",
+    "format": "UPC-A",
+    "title": "Zoo Tycoon",
+    "edition": "Standard",
+    "region": "LATAM",
+    "platform": "X1",
+    "ms_product_id": "BRWJS8P512VF",
+    "release_year": 2013,
+    "d2d_status": "NO"
+  },
+  {
+    "barcode": "889842230963",
+    "format": "UPC-A",
+    "title": "Zoo Tycoon: Ultimate Animal Collection",
+    "edition": "Standard",
+    "region": "NA",
+    "platform": "X1",
+    "ms_product_id": "9PJ06TZX4NMH",
+    "release_year": 2017,
+    "d2d_status": "PARTIAL"
   }
 ]
