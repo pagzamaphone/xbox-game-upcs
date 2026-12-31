@@ -121,6 +121,17 @@
     "d2d_status": "YES"
   },
   {
+    "barcode": "014633740035",
+    "format": "UPC-A",
+    "title": "Anthem",
+    "edition": "Standard",
+    "region": "NA",
+    "platform": "X1",
+    "ms_product_id": "BP9JQBJM0FNW",
+    "release_year": 2019,
+    "d2d_status": "YES"
+  },
+  {
     "barcode": "722674240147",
     "format": "UPC-A",
     "title": "Armored Core VI: Fires of Rubicon",
@@ -434,6 +445,17 @@
     "title": "Batman: Arkham Knight",
     "edition": "Standard",
     "region": "LATAM",
+    "platform": "X1",
+    "ms_product_id": "BSLX1RNXR6H7",
+    "release_year": 2015,
+    "d2d_status": "YES"
+  },
+  {
+    "barcode": "883929412068",
+    "format": "UPC-A",
+    "title": "Batman: Arkham Knight",
+    "edition": "Standard",
+    "region": "NA",
     "platform": "X1",
     "ms_product_id": "BSLX1RNXR6H7",
     "release_year": 2015,
@@ -808,6 +830,17 @@
     "title": "Call of Duty: Advanced Warfare (X1)",
     "edition": "Standard",
     "region": "EU",
+    "platform": "X1",
+    "ms_product_id": "C5BH6MG77VT5",
+    "release_year": 2014,
+    "d2d_status": "YES"
+  },
+  {
+    "barcode": "047875881907",
+    "format": "UPC-A",
+    "title": "Call of Duty: Advanced Warfare (X1)",
+    "edition": "Standard",
+    "region": "NA",
     "platform": "X1",
     "ms_product_id": "C5BH6MG77VT5",
     "release_year": 2014,
@@ -1925,6 +1958,17 @@
     "d2d_status": "YES"
   },
   {
+    "barcode": "014633384925",
+    "format": "UPC-A",
+    "title": "EA SPORTS College Football 25",
+    "edition": "Standard",
+    "region": "NA",
+    "platform": "XS",
+    "ms_product_id": "9NSDM7MBGG8L",
+    "release_year": 2024,
+    "d2d_status": "YES"
+  },
+  {
     "barcode": "014633749212",
     "format": "UPC-A",
     "title": "EA SPORTS FC 24 Xbox One",
@@ -1991,6 +2035,28 @@
     "d2d_status": "YES"
   },
   {
+    "barcode": "014633373417",
+    "format": "UPC-A",
+    "title": "EA SPORTS FIFA 20",
+    "edition": "Standard",
+    "region": "NA",
+    "platform": "X1",
+    "ms_product_id": "BV433V4B23LM",
+    "release_year": 2019,
+    "d2d_status": "YES"
+  },
+  {
+    "barcode": "014633367874",
+    "format": "UPC-A",
+    "title": "EA SPORTS NBA LIVE 15",
+    "edition": "Standard",
+    "region": "NA",
+    "platform": "X1",
+    "ms_product_id": "BRLHLMQX271N",
+    "release_year": 2014,
+    "d2d_status": "YES"
+  },
+  {
     "barcode": "014633734034",
     "format": "UPC-A",
     "title": "EA SPORTS NHL 16",
@@ -2010,6 +2076,17 @@
     "platform": "X1",
     "ms_product_id": "C1ZNK8MNHRRN",
     "release_year": 2015,
+    "d2d_status": "YES"
+  },
+  {
+    "barcode": "014633370867",
+    "format": "UPC-A",
+    "title": "EA SPORTS NHL 17",
+    "edition": "Standard",
+    "region": "NA",
+    "platform": "X1",
+    "ms_product_id": "BX4RTV7M28VS",
+    "release_year": 2016,
     "d2d_status": "YES"
   },
   {
@@ -2794,6 +2871,17 @@
     "d2d_status": "YES"
   },
   {
+    "barcode": "885370949902",
+    "format": "UPC-A",
+    "title": "Gears of War: Ultimate Edition (X1)",
+    "edition": "Standard",
+    "region": "NA",
+    "platform": "X1",
+    "ms_product_id": "BQT21VXFS52F",
+    "release_year": 2015,
+    "d2d_status": "YES"
+  },
+  {
     "barcode": "840486501796",
     "format": "UPC-A",
     "title": "Gex Trilogy",
@@ -2894,6 +2982,17 @@
   },
   {
     "barcode": "710425494512",
+    "format": "UPC-A",
+    "title": "Grand Theft Auto V (X1)",
+    "edition": "Standard",
+    "region": "NA",
+    "platform": "X1",
+    "ms_product_id": "BPJ686W6S0NH",
+    "release_year": 2014,
+    "d2d_status": "YES"
+  },
+  {
+    "barcode": "710425495267",
     "format": "UPC-A",
     "title": "Grand Theft Auto V (X1)",
     "edition": "Standard",
@@ -4730,6 +4829,17 @@
     "d2d_status": "NO"
   },
   {
+    "barcode": "710425496035",
+    "format": "UPC-A",
+    "title": "NBA 2K16 (X1)",
+    "edition": "Standard",
+    "region": "NA",
+    "platform": "X1",
+    "ms_product_id": "BQ051XFFMZHV",
+    "release_year": 2015,
+    "d2d_status": "YES"
+  },
+  {
     "barcode": "710425497841",
     "format": "UPC-A",
     "title": "NBA 2K17 (X1)",
@@ -5061,6 +5171,17 @@
   },
   {
     "barcode": "014633740165",
+    "format": "UPC-A",
+    "title": "NHL 21",
+    "edition": "Standard",
+    "region": "NA",
+    "platform": "X1",
+    "ms_product_id": "9NJHQ348TG58",
+    "release_year": 2020,
+    "d2d_status": "YES"
+  },
+  {
+    "barcode": "014633740172",
     "format": "UPC-A",
     "title": "NHL 21",
     "edition": "Standard",
@@ -6431,6 +6552,17 @@
     "region": "NA",
     "platform": "X1_XS",
     "ms_product_id": "9PG495V9BT52",
+    "release_year": 2022,
+    "d2d_status": "YES"
+  },
+  {
+    "barcode": "010086642216",
+    "format": "UPC-A",
+    "title": "Sonic Origins",
+    "edition": "Standard",
+    "region": "NA",
+    "platform": "X1",
+    "ms_product_id": "9MZ9D58RNDTF",
     "release_year": 2022,
     "d2d_status": "YES"
   },
@@ -7951,6 +8083,17 @@
     "ms_product_id": "C4DMGRPNSHXG",
     "release_year": 2014,
     "d2d_status": "PARTIAL"
+  },
+  {
+    "barcode": "887256022778",
+    "format": "UPC-A",
+    "title": "Watch_Dogs 2",
+    "edition": "Standard",
+    "region": "NA",
+    "platform": "X1",
+    "ms_product_id": "BSXLFN5QQZSC",
+    "release_year": 2016,
+    "d2d_status": "YES"
   },
   {
     "barcode": "887256022792",
